@@ -4,13 +4,13 @@
   "strategy": "COST_ADJUSTED_MOMENTUM",
   "cash": 3000.0,
   "equity": 3000.0,
-  "last_scan": "2026-11-28T18:21:34.181424+00:00",
+  "last_scan": "2026-11-28T23:46:19.759505+00:00",
   "markets": [
     {
       "slug": "tec-mls-winner-2026-11-07-vwh",
       "title": "Major League Soccer Champion",
-      "bid": 0.302,
-      "ask": 0.303
+      "bid": 0.298,
+      "ask": 0.34
     },
     {
       "slug": "tec-nfl-nfcwest-2027-01-10-w-sea",
@@ -21,8 +21,8 @@
     {
       "slug": "tec-nfl-nfcnorth-2027-01-10-w-chi",
       "title": "NFC North Division Winner",
-      "bid": 0.45,
-      "ask": 0.46
+      "bid": 0.44,
+      "ask": 0.45
     },
     {
       "slug": "tec-nfl-afcwest-2027-01-10-w-kc",
@@ -45,8 +45,8 @@
     {
       "slug": "tec-nfl-nfcnorth-2027-01-10-w-det",
       "title": "NFC North Division Winner",
-      "bid": 0.21,
-      "ask": 0.22
+      "bid": 0.24,
+      "ask": 0.25
     },
     {
       "slug": "tec-nfl-afcchamp-2027-01-31-w-kanchi",
@@ -55,10 +55,10 @@
       "ask": 0.18
     },
     {
-      "slug": "aachc-ufc-flyw-2026-12-31-champ-josvan",
-      "title": "UFC Flyweight Champion on Dec 31, 2026",
-      "bid": 0.95,
-      "ask": 0.96
+      "slug": "ipcc-2026ipos-revolut",
+      "title": "Which Companies Will Confirm an IPO in 2026",
+      "bid": 0.01,
+      "ask": 0.02
     }
   ],
   "trades": [],
@@ -68,19 +68,19 @@
     "eligible_markets": 30,
     "market_samples": [
       {
-        "slug": "aachc-ufc-flyw-2026-12-31-champ-tattai",
+        "slug": "ipcc-2026ipos-revolut",
         "closed": false,
         "endDate": "2027-01-15T04:00:00Z",
         "rejected": null
       },
       {
-        "slug": "aachc-ufc-flyw-2026-12-31-champ-kaikar",
+        "slug": "ipcc-2026ipos-deel",
         "closed": false,
         "endDate": "2027-01-15T04:00:00Z",
         "rejected": null
       },
       {
-        "slug": "aachc-ufc-flyw-2026-12-31-champ-amialb",
+        "slug": "ipcc-2026ipos-brex",
         "closed": false,
         "endDate": "2027-01-15T04:00:00Z",
         "rejected": null
@@ -93,17 +93,17 @@
       "past_end": 0,
       "higher_fee_category": 0
     },
-    "watched_markets": 10,
+    "watched_markets": 11,
     "slugs_checked": 12,
     "valid_quotes": 9,
     "sample_errors": [
-      "aachc-ufc-flyw-2026-12-31-champ-tattai: no valid two-sided BBO",
-      "aachc-ufc-flyw-2026-12-31-champ-kaikar: no valid two-sided BBO",
-      "aachc-ufc-flyw-2026-12-31-champ-amialb: no valid two-sided BBO"
+      "ipcc-2026ipos-deel: no valid two-sided BBO",
+      "ipcc-2026ipos-brex: no valid two-sided BBO",
+      "ipcc-2026ipos-stripe: no valid two-sided BBO"
     ],
     "rate_limited": false
   },
-  "quotes_as_of": "2026-11-28T18:21:34.181424+00:00",
+  "quotes_as_of": "2026-11-28T23:46:19.759505+00:00",
   "peak_equity": 3000.0,
   "initial_capital": 3000.0,
   "virtual_deposits": 2000.0,
@@ -2087,20 +2087,6 @@
         "time": "2026-11-22T00:20:38.674968+00:00"
       }
     ],
-    "ipcc-2026ipos-revolut": [
-      {
-        "mid": 0.015,
-        "time": "2026-11-06T22:04:36.639141+00:00"
-      },
-      {
-        "mid": 0.015,
-        "time": "2026-11-08T19:03:57.852435+00:00"
-      },
-      {
-        "mid": 0.015,
-        "time": "2026-11-22T00:20:38.674968+00:00"
-      }
-    ],
     "ipcc-2026ipos-deel": [
       {
         "mid": 0.015,
@@ -2771,6 +2757,24 @@
         "time": "2026-11-28T18:22:05.410018+00:00"
       }
     ],
+    "ipcc-2026ipos-revolut": [
+      {
+        "mid": 0.015,
+        "time": "2026-11-06T22:04:36.639141+00:00"
+      },
+      {
+        "mid": 0.015,
+        "time": "2026-11-08T19:03:57.852435+00:00"
+      },
+      {
+        "mid": 0.015,
+        "time": "2026-11-22T00:20:38.674968+00:00"
+      },
+      {
+        "mid": 0.015,
+        "time": "2026-11-28T23:46:50.941672+00:00"
+      }
+    ],
     "tec-nfl-afcchamp-2027-01-31-w-kanchi": [
       {
         "mid": 0.15000000000000002,
@@ -2807,6 +2811,10 @@
       {
         "mid": 0.175,
         "time": "2026-11-28T18:22:05.410018+00:00"
+      },
+      {
+        "mid": 0.175,
+        "time": "2026-11-28T23:46:50.941672+00:00"
       }
     ],
     "tec-nfl-nfcnorth-2027-01-10-w-det": [
@@ -2873,6 +2881,10 @@
       {
         "mid": 0.215,
         "time": "2026-11-28T18:22:05.410018+00:00"
+      },
+      {
+        "mid": 0.245,
+        "time": "2026-11-28T23:46:50.941672+00:00"
       }
     ],
     "aachc-ufc-middlew-2026-12-31-champ-israde": [
@@ -2931,6 +2943,10 @@
       {
         "mid": 0.02,
         "time": "2026-11-28T18:22:05.410018+00:00"
+      },
+      {
+        "mid": 0.02,
+        "time": "2026-11-28T23:46:50.941672+00:00"
       }
     ],
     "aachc-ufc-lightw-2026-12-31-champ-jusgae": [
@@ -3065,13 +3081,13 @@
       {
         "mid": 0.935,
         "time": "2026-11-28T18:22:05.410018+00:00"
+      },
+      {
+        "mid": 0.935,
+        "time": "2026-11-28T23:46:50.941672+00:00"
       }
     ],
     "tec-nfl-afcwest-2027-01-10-w-kc": [
-      {
-        "mid": 0.425,
-        "time": "2026-11-14T08:00:07.143896+00:00"
-      },
       {
         "mid": 0.425,
         "time": "2026-11-14T14:49:57.183942+00:00"
@@ -3259,13 +3275,13 @@
       {
         "mid": 0.475,
         "time": "2026-11-28T18:22:05.410018+00:00"
+      },
+      {
+        "mid": 0.475,
+        "time": "2026-11-28T23:46:50.941672+00:00"
       }
     ],
     "tec-mls-winner-2026-11-07-vwh": [
-      {
-        "mid": 0.162,
-        "time": "2026-11-14T08:00:07.143896+00:00"
-      },
       {
         "mid": 0.163,
         "time": "2026-11-14T14:49:57.183942+00:00"
@@ -3453,13 +3469,13 @@
       {
         "mid": 0.3025,
         "time": "2026-11-28T18:22:05.410018+00:00"
+      },
+      {
+        "mid": 0.319,
+        "time": "2026-11-28T23:46:50.941672+00:00"
       }
     ],
     "tec-nfl-nfcwest-2027-01-10-w-sea": [
-      {
-        "mid": 0.10500000000000001,
-        "time": "2026-11-14T08:00:07.143896+00:00"
-      },
       {
         "mid": 0.10500000000000001,
         "time": "2026-11-14T14:49:57.183942+00:00"
@@ -3647,13 +3663,13 @@
       {
         "mid": 0.055,
         "time": "2026-11-28T18:22:05.410018+00:00"
+      },
+      {
+        "mid": 0.055,
+        "time": "2026-11-28T23:46:50.941672+00:00"
       }
     ],
     "tec-nfl-nfcnorth-2027-01-10-w-chi": [
-      {
-        "mid": 0.365,
-        "time": "2026-11-14T08:00:07.143896+00:00"
-      },
       {
         "mid": 0.365,
         "time": "2026-11-14T14:49:57.183942+00:00"
@@ -3841,12 +3857,16 @@
       {
         "mid": 0.455,
         "time": "2026-11-28T18:22:05.410018+00:00"
+      },
+      {
+        "mid": 0.445,
+        "time": "2026-11-28T23:46:50.941672+00:00"
       }
     ]
   },
   "max_drawdown_pct": 0.0,
   "paper_status": "ACTIVE",
-  "paper_updated_at": "2026-11-28T18:22:05.410018+00:00",
+  "paper_updated_at": "2026-11-28T23:46:50.941672+00:00",
   "pricing_note": "Taker fee theta=0.0695 per official schedule (verified 2026-10-28); 0.5% adverse slippage per side is an assumption. No depth, latency, news attribution or settlement. Stale marks are not executable.",
   "fee_model": "POLYMARKET_US_TAKER_P_TIMES_ONE_MINUS_P",
   "fee_theta": 0.0695,
@@ -4147,7 +4167,7 @@
   "news_context": [
     {
       "slug": "tec-mls-winner-2026-11-07-vwh",
-      "query": "major champion soccer",
+      "query": "champion soccer major",
       "articles": [
         {
           "headline": "Major League Soccer (MLS) TV Schedule: Upcoming games, dates and kick-off times - Goal.com",
@@ -4165,35 +4185,35 @@
     },
     {
       "slug": "tec-nfl-nfcwest-2027-01-10-w-sea",
-      "query": "division nfc west",
+      "query": "division west nfc",
       "articles": [
-        {
-          "headline": "Seahawks at 49ers: How to Watch Crucial NFC West Showdown - Yahoo Sports",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPam5rbWFRZjNCS1VILS1mbm4tOXpMbVM0ckFUY3d4RmRwZTFqSGFGM0dCQkNBdVZFRXN3QXdTR0x1QWRQUEJ1MWZhSm9JUk5rSHdnRVpNQUk5OGRlQlZiRTJDT3hZbnNkeW1kTUEzNXpENGVlZi00WUM0TnlNZ1hNaEFQN0RnZTQ?oc=5",
-          "published_at": "2026-11-28T15:46:59+00:00",
-          "matching_terms": [
-            "nfc",
-            "west"
-          ],
-          "causation_verified": false
-        },
-        {
-          "headline": "NFL Week 12 picks & props: Darnold returns to face NFC West rival - theScore",
-          "source": "theScore",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa18zRGZjZ1NLM3MxdmhpZlZhTDRzVklwVTc3dy11VW5ibWF0cUc4cHhGOWE2R0ZpWlBBVUtUei0ybFRuSFY3S1J1bnEtb0d3SUNveFZQdjZoYWFXMHJDNkh2MHhuNGVGaXJYNU5peTVtUG5ydDBSNmZBRDdjR3doS3ZaU0tZMFY4NWJQbTRIUTdocHIxbVVBVGRhRzROSVltTDdvYm9saw?oc=5",
-          "published_at": "2026-11-27T22:26:31+00:00",
-          "matching_terms": [
-            "nfc",
-            "west"
-          ],
-          "causation_verified": false
-        },
         {
           "headline": "Can the 49ers lock up the NFC West after exceeding preseason expectations? - ESPN Singapore",
           "source": "ESPN Singapore",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWlN2aEN0NzI0Q0txZWstREo3ZnZlaEkwNU5nMlJqWHpGYlBWS0djSWFSUDd6ai1CenNjVUlPUHJNSUNaTEdFZWt4WFBPVFVvRlNaTm5aMC10UTRaQTNlVHB6ZjhrTklIOE4yUjNuSElQQVE1VVJJcjlFei12T09RQ1pyRkpEdU04TnNCdVJsVkpOUHRxdHBuUg?oc=5",
           "published_at": "2026-11-28T02:11:09+00:00",
+          "matching_terms": [
+            "nfc",
+            "west"
+          ],
+          "causation_verified": false
+        },
+        {
+          "headline": "2026 all-West Michigan Conference Rivers Division volleyball teams - Traverse City Record-Eagle",
+          "source": "Traverse City Record-Eagle",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPekxRMWh6N3BJWHgySUZDcHJTTjNIUHdnelU2N3RZdVA3WE5KVERDYVZyN1Btd2h6TmdrMUxDN0Q5Q1daQU5rcGtZWDBNQnpmQkt6UHcxQU1lSFU0eW1iLXlsTURSbFp3TlZFTWUwWXZ2VzZwV1k1TDBQVVRtV2Nac21HN1BvSU1sWGVTRXFYUjlzXzFPT2ZHLTFBWDRuWXp1ckJqT0FuNnNyX0pBbVM5QWJBWHp1TkdrN1lmTVZ2N2R2SE1vbUw3aFc5YWRNWjJYTDFxbFhYRHZqTkUyb1dybENBVUVtc1U?oc=5",
+          "published_at": "2026-11-28T15:45:00+00:00",
+          "matching_terms": [
+            "division",
+            "west"
+          ],
+          "causation_verified": false
+        },
+        {
+          "headline": "Brock Purdy Injury Could Change Everything for Rams in NFC West Race - Sports Illustrated",
+          "source": "Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TdWdva0YtUEJna25jbVltVm9uaGVwSHNVdjBjNHJaSC05SUhnbW9qYTg1aUhfWllwWnJiT2c2TEUzSW1CSncwejhXakI0c0QxQ3F0MHh6VWZDYUZJSU8wN2piaU9SeG1FRGxMYUNSSlg1RDAwUG5Fbjd3?oc=5",
+          "published_at": "2026-11-28T23:35:26+00:00",
           "matching_terms": [
             "nfc",
             "west"
@@ -4205,12 +4225,12 @@
     },
     {
       "slug": "tec-nfl-nfcnorth-2027-01-10-w-chi",
-      "query": "north nfc division",
+      "query": "division north nfc",
       "articles": [
         {
-          "headline": "2027 NFC North Division Mock Draft: Making picks ahead of Week 12 - Fort Worth Star-Telegram",
-          "source": "Fort Worth Star-Telegram",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GS1pkQnpoV200WHE1ZTVNLS1fcC0zbnhGaW9lY2VGTFlDb25RYjVfbHVWTEQzOG55alBMbDFkME1vc1IzVlQ4OUlTYkJtZFNDdUgyZVhZcmtoWmdBY2dkUmdwNlhxa0FjQkE?oc=5",
+          "headline": "2027 NFC North Division Mock Draft: Making picks ahead of Week 12 - Charlotte Observer",
+          "source": "Charlotte Observer",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12MDlwaXpNMXZpVzE0QmQ3ZlRBQlhSbXVENEpVaTlMaTdCUmFsUHE0ZnJLUUJ3azR0aUZ1ai1BLWJzVVB6ck44dDBSSGs5Tzg3UXZUYXFDczd4bWVpcVZwRzdVZ1ZBTHgyWmE0Mlh6RQ?oc=5",
           "published_at": "2026-11-28T00:39:00+00:00",
           "matching_terms": [
             "division",
@@ -4220,22 +4240,21 @@
           "causation_verified": false
         },
         {
-          "headline": "Clarity in the NFC North.: Vikings Get Picture of Where They Stand in NFL's Toughest Division - Yahoo Sports",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObUx4VHhCMGdoUWxVZjlGcjFmMmFiV1FCaGk2TmRpNTdENEFJeHY3LUw2blB6ZUpwQk8tbmNodUxRZHMyUlVaN2o3RzlOTFE1MTZzbzE4Um5YOWFhbHFMZFE4cThUc1dOZXpMbl83Q2Q3Z2Y0OFRHeUpDOEE5QktUX3otNmpHX2RWb245a1EwUQ?oc=5",
-          "published_at": "2026-11-27T21:17:13+00:00",
+          "headline": "Detroit Lions’ playoff, NFC North odds still high despite loss to Bears - Pride Of Detroit",
+          "source": "Pride Of Detroit",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUnJVMnBIR0tKU2RkeVlRUHJJQ1J0NXBVSHQzZEdmYi1wNHRhVGxpbW0xdGhWNjU0cWZhUEYwYXVDcUppanhROWNlZXZ1YTY3LV9sNllhUnZDcDNHcl9DTnc4cGFsWE1RcXNudHJfd0ZsQ2VWX2pUdHgzdnBLTVVwVGhya0Y2TG52ZFFUR0txT3pkaVg1LW8zQTcydXVfZzZiY052THFLSVZpRWZocHpPc3RvZXdjNEFuNkdF?oc=5",
+          "published_at": "2026-11-28T12:50:27+00:00",
           "matching_terms": [
-            "division",
             "nfc",
             "north"
           ],
           "causation_verified": false
         },
         {
-          "headline": "Clarity in the NFC North.: Vikings Get Picture of Where They Stand in NFL's Toughest Division - AOL.co.uk",
-          "source": "AOL.co.uk",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONlhtcjd5dHJnVzRwZ3Z6WUVGMzJUWEVKclJRMHp0dUpSODZSZDRwdWFCSEtnUlZsUXF3VFRXMmJPZFNKRGJIYmExdDlJWDgxQnBHN192bkdlUVNNM1pYazRyeHhxWjFuT0RzZFJrUjI1RzQ2TXFVS2pLbzV5Vml0a2RQWjlLQQ?oc=5",
-          "published_at": "2026-11-27T21:17:13+00:00",
+          "headline": "2027 NFC North Division Mock Draft: Making picks ahead of Week 12 - AOL.ca",
+          "source": "AOL.ca",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxMzhzVEd5dDRma1RHOG5mZUZ1b01pNXNpeUNLRWk0RGpoNnBfeGRqRDYtcFB6XzFBelg5YzVBOFBlNVJRcS1HcmU0eFEyN3NNck5KYS0tV1d1T19RREFTOTZmYzRJYlBEdU5mSTctTWhncUpKQndmd3hWOA?oc=5",
+          "published_at": "2026-11-28T00:39:00+00:00",
           "matching_terms": [
             "division",
             "nfc",
@@ -4248,16 +4267,16 @@
     },
     {
       "slug": "tec-nfl-afcwest-2027-01-10-w-kc",
-      "query": "division west afc",
+      "query": "division afc west",
       "articles": [
         {
-          "headline": "Here’s where the Broncos stand right now in the division and the AFC playoff picture - Yahoo Sports",
+          "headline": "Broncos’ Black Friday loss gives Chiefs life in AFC West race - Yahoo Sports",
           "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRkR3N01Cc3dyUFlucVo1UGk0MVVHSGZ5UFgtalNYUHVCS0MxelAyTnprNEduSzVYV3dqb0t0TXJCT2dqc1FFQ2FpZ2IyejBCOUFfLUNsSzNBYXdJMGFlR1dwVmcyWklwbzUtMnNwNzl3WlpjczBMLW9mYTZmdDZPcHJlOW5PUnUwMHQ5V1p3?oc=5",
-          "published_at": "2026-11-27T22:54:55+00:00",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWVUdW9BVU5yQk90ZERUV1FoSl9zUkRwaktNaWJ6bHVJSHdtd0dEMzhsQXV3YUtncXNLdEtkRC1yWnF1elo3cG1IV05kcjNVcGUtclExVGtpU2ZLUVFlUy1XTDNVMGFVaUZXTWtOcjFfa2ZUVWxNUzRzV3pGSHo3QVZYSDZyejBOUEFoNA?oc=5",
+          "published_at": "2026-11-28T18:30:00+00:00",
           "matching_terms": [
             "afc",
-            "division"
+            "west"
           ],
           "causation_verified": false
         },
@@ -4287,40 +4306,40 @@
       "status": "matched"
     }
   ],
-  "news_updated_at": "2026-11-28T18:22:05.675722+00:00",
+  "news_updated_at": "2026-11-28T23:46:51.106476+00:00",
   "news_note": "Public RSS headlines, time-window and keyword matches only; NOT proof of causation and NOT a trading signal.",
   "watchlist": {
     "tec-mls-winner-2026-11-07-vwh": {
       "title": "Major League Soccer Champion",
-      "last_valid": "2026-11-28T18:21:34.181424+00:00"
+      "last_valid": "2026-11-28T23:46:19.759505+00:00"
     },
     "tec-nfl-nfcwest-2027-01-10-w-sea": {
       "title": "NFC West Division Winner",
-      "last_valid": "2026-11-28T18:21:34.181424+00:00"
+      "last_valid": "2026-11-28T23:46:19.759505+00:00"
     },
     "tec-nfl-nfcnorth-2027-01-10-w-chi": {
       "title": "NFC North Division Winner",
-      "last_valid": "2026-11-28T18:21:34.181424+00:00"
+      "last_valid": "2026-11-28T23:46:19.759505+00:00"
     },
     "tec-nfl-afcwest-2027-01-10-w-kc": {
       "title": "AFC West Division Winner",
-      "last_valid": "2026-11-28T18:21:34.181424+00:00"
+      "last_valid": "2026-11-28T23:46:19.759505+00:00"
     },
     "aachc-ufc-lightw-2026-12-31-champ-jusgae": {
       "title": "UFC Lightweight Champion on Dec 31, 2026",
-      "last_valid": "2026-11-28T18:21:34.181424+00:00"
+      "last_valid": "2026-11-28T23:46:19.759505+00:00"
     },
     "aachc-ufc-middlew-2026-12-31-champ-israde": {
       "title": "UFC Middleweight Champion on Dec 31, 2026",
-      "last_valid": "2026-11-28T18:21:34.181424+00:00"
+      "last_valid": "2026-11-28T23:46:19.759505+00:00"
     },
     "tec-nfl-nfcnorth-2027-01-10-w-det": {
       "title": "NFC North Division Winner",
-      "last_valid": "2026-11-28T18:21:34.181424+00:00"
+      "last_valid": "2026-11-28T23:46:19.759505+00:00"
     },
     "tec-nfl-afcchamp-2027-01-31-w-kanchi": {
       "title": "AFC Champion",
-      "last_valid": "2026-11-28T18:21:34.181424+00:00"
+      "last_valid": "2026-11-28T23:46:19.759505+00:00"
     },
     "tec-nfl-dpoy-2027-02-11-w-abdcar": {
       "title": "Pro Football Defensive Player of the Year",
@@ -4329,6 +4348,10 @@
     "aachc-ufc-flyw-2026-12-31-champ-josvan": {
       "title": "UFC Flyweight Champion on Dec 31, 2026",
       "last_valid": "2026-11-28T18:21:34.181424+00:00"
+    },
+    "ipcc-2026ipos-revolut": {
+      "title": "Which Companies Will Confirm an IPO in 2026",
+      "last_valid": "2026-11-28T23:46:19.759505+00:00"
     }
   },
   "momentum_lookback_minutes": [
@@ -4339,7 +4362,7 @@
   "fee_verified_at": "2026-10-28",
   "account_link": {
     "status": "connected_read_only",
-    "checked_at": "2026-11-28T18:22:06.989028+00:00",
+    "checked_at": "2026-11-28T23:46:52.386602+00:00",
     "live_trading_enabled": false
   }
 }
