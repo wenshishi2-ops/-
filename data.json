@@ -4,67 +4,13 @@
   "strategy": "COST_ADJUSTED_MOMENTUM",
   "cash": 3000.0,
   "equity": 3000.0,
-  "last_scan": "2026-12-02T14:35:32.086467+00:00",
+  "last_scan": "2026-12-03T16:49:01.030780+00:00",
   "markets": [
     {
-      "slug": "tec-mls-winner-2026-11-07-vwh",
-      "title": "Major League Soccer Champion",
-      "bid": 0.339,
-      "ask": 0.34
-    },
-    {
-      "slug": "tec-nfl-nfcwest-2027-01-10-w-sea",
-      "title": "NFC West Division Winner",
+      "slug": "tec-nfl-dpoy-2027-02-11-w-quiwil",
+      "title": "Pro Football Defensive Player of the Year",
       "bid": 0.01,
       "ask": 0.02
-    },
-    {
-      "slug": "tec-nfl-nfcnorth-2027-01-10-w-chi",
-      "title": "NFC North Division Winner",
-      "bid": 0.44,
-      "ask": 0.45
-    },
-    {
-      "slug": "tec-nfl-afcwest-2027-01-10-w-kc",
-      "title": "AFC West Division Winner",
-      "bid": 0.46,
-      "ask": 0.47
-    },
-    {
-      "slug": "aachc-ufc-lightw-2026-12-31-champ-jusgae",
-      "title": "UFC Lightweight Champion on Dec 31, 2026",
-      "bid": 0.97,
-      "ask": 0.98
-    },
-    {
-      "slug": "aachc-ufc-middlew-2026-12-31-champ-israde",
-      "title": "UFC Middleweight Champion on Dec 31, 2026",
-      "bid": 0.01,
-      "ask": 0.02
-    },
-    {
-      "slug": "tec-nfl-nfcnorth-2027-01-10-w-det",
-      "title": "NFC North Division Winner",
-      "bid": 0.22,
-      "ask": 0.23
-    },
-    {
-      "slug": "tec-nfl-afcchamp-2027-01-31-w-kanchi",
-      "title": "AFC Champion",
-      "bid": 0.15,
-      "ask": 0.16
-    },
-    {
-      "slug": "aachc-ufc-welterw-2026-12-31-champ-islmak",
-      "title": "UFC Welterweight Champion on Dec 31, 2026",
-      "bid": 0.96,
-      "ask": 0.98
-    },
-    {
-      "slug": "aachc-ufc-featherw-2026-12-31-champ-dielop",
-      "title": "UFC Featherweight Champion on Dec 31, 2026",
-      "bid": 0.01,
-      "ask": 0.03
     }
   ],
   "trades": [],
@@ -74,21 +20,21 @@
     "eligible_markets": 30,
     "market_samples": [
       {
-        "slug": "aachc-ufc-welterw-2026-12-31-champ-iangar",
+        "slug": "tec-nfl-dpoy-2027-02-11-w-rasgar",
         "closed": false,
-        "endDate": "2027-01-15T04:00:00Z",
+        "endDate": "2027-02-26T04:00:00Z",
         "rejected": null
       },
       {
-        "slug": "aachc-ufc-welterw-2026-12-31-champ-islmak",
+        "slug": "tec-nfl-dpoy-2027-02-11-w-quimit",
         "closed": false,
-        "endDate": "2027-01-15T04:00:00Z",
+        "endDate": "2027-02-26T04:00:00Z",
         "rejected": null
       },
       {
-        "slug": "aachc-ufc-featherw-2026-12-31-champ-dielop",
+        "slug": "tec-nfl-dpoy-2027-02-11-w-quiwil",
         "closed": false,
-        "endDate": "2027-01-15T04:00:00Z",
+        "endDate": "2027-02-26T04:00:00Z",
         "rejected": null
       }
     ],
@@ -99,16 +45,17 @@
       "past_end": 0,
       "higher_fee_category": 0
     },
-    "watched_markets": 11,
-    "slugs_checked": 12,
-    "valid_quotes": 10,
+    "watched_markets": 1,
+    "slugs_checked": 4,
+    "valid_quotes": 1,
     "sample_errors": [
-      "aachc-ufc-welterw-2026-12-31-champ-iangar: no valid two-sided BBO",
-      "aachc-ufc-featherw-2026-12-31-champ-yairod: no valid two-sided BBO"
+      "tec-nfl-dpoy-2027-02-11-w-rasgar: no valid two-sided BBO",
+      "tec-nfl-dpoy-2027-02-11-w-quimit: no valid two-sided BBO",
+      "tec-nfl-dpoy-2027-02-11-w-patsur: no valid two-sided BBO"
     ],
     "rate_limited": false
   },
-  "quotes_as_of": "2026-12-02T14:35:32.086467+00:00",
+  "quotes_as_of": "2026-12-03T16:49:01.030780+00:00",
   "peak_equity": 3000.0,
   "initial_capital": 3000.0,
   "virtual_deposits": 2000.0,
@@ -4047,11 +3994,17 @@
         "mid": 0.02,
         "time": "2026-12-02T14:36:03.672185+00:00"
       }
+    ],
+    "tec-nfl-dpoy-2027-02-11-w-quiwil": [
+      {
+        "mid": 0.015,
+        "time": "2026-12-03T16:49:11.407767+00:00"
+      }
     ]
   },
   "max_drawdown_pct": 0.0,
   "paper_status": "ACTIVE",
-  "paper_updated_at": "2026-12-02T14:36:03.672185+00:00",
+  "paper_updated_at": "2026-12-03T16:49:11.407767+00:00",
   "pricing_note": "Taker fee theta=0.0695 per official schedule (verified 2026-10-28); 0.5% adverse slippage per side is an assumption. No depth, latency, news attribution or settlement. Stale marks are not executable.",
   "fee_model": "POLYMARKET_US_TAKER_P_TIMES_ONE_MINUS_P",
   "fee_theta": 0.0695,
@@ -4351,141 +4304,17 @@
   "model_note": "No AI probability model; RSS news associations are not causal explanations. Taker fee per the official Polymarket US schedule (theta 0.0695, cent rounding); no maker or volume rebates assumed.",
   "news_context": [
     {
-      "slug": "tec-mls-winner-2026-11-07-vwh",
-      "query": "soccer major champion",
+      "slug": "tec-nfl-dpoy-2027-02-11-w-quiwil",
+      "query": "player football pro defensive",
       "articles": [
         {
-          "headline": "Stanford, Purdue, Kansas Pull Off Major 2026 NCAA Soccer Tournament Upsets - Just Women's Sports",
-          "source": "Just Women's Sports",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdC1tZHQwcURJYUhCSmJ4b2x6a0gwZ25nSnBqYV9NMDN3ZmRXdm5VX1FCeEp1NGN3ZGdXTm94QmVyWDhhSEVHQTFIT0JuZURWYW0zXzlEQjktbTRXU3ZoUFhaUkF0UWJrTkwxaFN3VTRuRG10OTF0NzBFd1Q5MlZqcXZOekJKUWdqQVgzdHhUMVE3ZGZx?oc=5",
-          "published_at": "2026-12-01T15:41:28+00:00",
+          "headline": "Haloti Ngata, All-Pro defensive tackle and Super Bowl champion for the Ravens, dies at 42 - AFRO News",
+          "source": "AFRO News",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObmVBdExOaTJ0Q0Y4R3QyNjR4Y3VoU0Jmb1pHbTlXVnRGaTNqdTFUeWtPSVFuT1NPMjZQa0dNSUloSnJNcEJWYUxidmNuUHRqOUZ4dV93Y1VMQ1dLZVlnbjhzOGVNSWlEOXVKMTJ1M0hlSDZtWFBDbDVKS3VFX3pvUWJPSy1SSkgwdHdMcXdrVTZaaGhVQ0xpT1djZ25SYTJPTm5Ia0l4SUI2bERCZ1Bmbi0xMGkydXpXRXBuZHRtXzBrUQ?oc=5",
+          "published_at": "2026-12-02T19:20:39+00:00",
           "matching_terms": [
-            "major",
-            "soccer"
-          ],
-          "causation_verified": false
-        }
-      ],
-      "status": "matched"
-    },
-    {
-      "slug": "tec-nfl-nfcwest-2027-01-10-w-sea",
-      "query": "division nfc west",
-      "articles": [
-        {
-          "headline": "49ers own NFC West, but resurgent Rams can still wreck their January - Yahoo Sports",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT1VERE1JbTZKakRKMi13bzlwTDFEY3RJSnhqdTFiS1ZKeXNWTDVwYUxuN21PQnJPay1JMThJZ0J4Vmc0OWh6ZW5nSHdlUFdzR096OHZMVndvZ3pnVE1yOFkxb18xdzNfNTNGX3BiYy1Rd1hHZEx6R3ZvalJrN3BISHQ5czlISTli?oc=5",
-          "published_at": "2026-12-01T19:46:45+00:00",
-          "matching_terms": [
-            "nfc",
-            "west"
-          ],
-          "causation_verified": false
-        },
-        {
-          "headline": "NFC South Week 12 Review: The division is the Panthers to lose - The Falcoholic",
-          "source": "The Falcoholic",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS1JiVGZhT2FkbTBTTng4S1RiVzRyQ3BQVWpaRE5VZk9YRHNYUDZ6TFZ5NGlNdFFOM1B5SXJXbkJrQjdtN2VrSmFwbXpLRTliU0J0bHhfQ2pEXzJkcWdYbU0wank3dWc5X3J6VFZ6R2FDd3NqdWxzdWtIZG9NMC1SeTN0Q3ZpWmp0Z3dpR21RSlpyNkZINWZPLWVCMEpfc2dTeGhCT3JYYWw3ZVBKTGttTnhFQm5yUkRLeGd5ckR2SXlMZHRLWkZCRXpEM2R3SHJpVHFobmFxc3ROWjFOV3FXYmZn?oc=5",
-          "published_at": "2026-12-01T17:00:00+00:00",
-          "matching_terms": [
-            "division",
-            "nfc"
-          ],
-          "causation_verified": false
-        },
-        {
-          "headline": "NFC West power rankings: Seahawks slip after second-half meltdown vs. 49ers - 12th Man Rising",
-          "source": "12th Man Rising",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN3hVNGdXMDFTRC1hcWVGaFNPWDhmVjRwd2Z4YUloakowZmowTWZYb0VISEhSOGNKWTdPaEktTjhtZmhyQ2RpeEN1aDZZM2hpdWpabDB4NVhfVUxZNGpDRUw0TVhUbzZXeVF1NHJDTWFqRFk2T2JwclFoT1lXcXEyOGlSRFFBWUtJU0JHU1FncFR2SHVqODRONmp5cmpjdmc?oc=5",
-          "published_at": "2026-12-01T17:00:00+00:00",
-          "matching_terms": [
-            "nfc",
-            "west"
-          ],
-          "causation_verified": false
-        }
-      ],
-      "status": "matched"
-    },
-    {
-      "slug": "tec-nfl-nfcnorth-2027-01-10-w-chi",
-      "query": "division nfc north",
-      "articles": [
-        {
-          "headline": "NFC North division standings update after Week 12 - Yahoo Sports",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU1pYdDdva0llU25yOGhTWEMtbWZsUVUwU2p1cTR2LTdFVjJnY1dYZzJRY2xYWm5lWTdZb3prODRkRkYtZ3ROc0JVemxCbUNieTVxRXBVUEJJTHNXdFY5T0htNVVjbEFWMU1PdzdkSEZld1EwRzh3Q2Q0TDdxUlhJWGRSbjBGLUdRcmZCb01USQ?oc=5",
-          "published_at": "2026-12-02T04:25:00+00:00",
-          "matching_terms": [
-            "division",
-            "nfc",
-            "north"
-          ],
-          "causation_verified": false
-        },
-        {
-          "headline": "NFC North division standings update after Week 12 - Raleigh News & Observer",
-          "source": "Raleigh News & Observer",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13Slh3TGFiR2lESkNfLTZqUXhRcG41ZW5ZSWh3VXlDUm5abEFTelBmQnRFRFB0UENpdGRYZXN5Mk1sTXpPYVZTWVh4NWpnWFkzdjJETFJ4RFEzR2NGak9kNFpmZDE3akpH?oc=5",
-          "published_at": "2026-12-02T04:25:00+00:00",
-          "matching_terms": [
-            "division",
-            "nfc",
-            "north"
-          ],
-          "causation_verified": false
-        },
-        {
-          "headline": "Polymarket NFC North odds: Who wins the NFL’s best division in 2026? - MLive.com",
-          "source": "MLive.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU3A0M0stRkg0S1NtQWZHSTZaUnJya210bjctVWpxaC1zSGxiZnNOOXp3VVMwTVdmV2lnWFNUWmIzUzZlYVVZS2ZQX1lRWnhJcDFfaW1xVXVHRzN2ODZaQjBXaHVtV3BrU05TalY5c0FycWp5QU9LNk1FTFpDd2ZJckVldWQ5ekZfRXp1WE1qSWRwclF2UXJQOXdTSmZCaGVvbUpkc1hfN1VMcEdZbWt1MWFESTFjZw?oc=5",
-          "published_at": "2026-12-01T18:20:00+00:00",
-          "matching_terms": [
-            "division",
-            "nfc",
-            "north"
-          ],
-          "causation_verified": false
-        }
-      ],
-      "status": "matched"
-    },
-    {
-      "slug": "tec-nfl-afcwest-2027-01-10-w-kc",
-      "query": "division afc west",
-      "articles": [
-        {
-          "headline": "AFC West Division Winner on Polymarket: Broncos vs. Chiefs - WTOP News",
-          "source": "WTOP News",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd216MzRTY3ZnWjZDTmhBOExaX2lBVERuMVVWaEI2NG9jRm5vU0dzMER0ZVhncURyeWYxZFBURkN4dXAzRkVlSWdGanNMWl9Pck9zU1A3Uk9DTUdGN3owVmRfaU40Qno1WkJhbkZKVlF4ZXppVXMzVXVmMEpZbUJjcFJDa21CVGxBX0JYV1d2N24?oc=5",
-          "published_at": "2026-12-01T20:56:58+00:00",
-          "matching_terms": [
-            "afc",
-            "division",
-            "west"
-          ],
-          "causation_verified": false
-        },
-        {
-          "headline": "AFC West Roundup: Broncos and Chiefs still tied after Week 12 stumbles - Mile High Sports",
-          "source": "Mile High Sports",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSjB4Y0NJZ19Ha1ByNVdXTXM1LU1uR2ZoeEhQeGM1N2FDNGJ1SGxwYVd0cHFnTzFvRlRIMFQwTzB1emRoUm85aG5VX3BKZHB3bkhlYU4wNHdXQVVCZXBwS2JfMEJ0dkNXTWNtVjhiZDFlWlFFRXE2RTk4dGhhd1FPYUtRSnJ6ajM2NFJyVHdMTUJQTnd0TEwwSVl0bUpMQQ?oc=5",
-          "published_at": "2026-12-02T00:14:30+00:00",
-          "matching_terms": [
-            "afc",
-            "west"
-          ],
-          "causation_verified": false
-        },
-        {
-          "headline": "Denver Broncos Odds: Can Denver Beat Kansas City to the AFC West Title? - The Sporting Base",
-          "source": "The Sporting Base",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTjNvb2xzQmFNVnd6QXNIN1d1Z1dkanBEbkJDazM3OHEtV0swWUVOby0yeVRjdkVTbVlsbXR3dllkOUdtT3h0V3dkV09RTHFHYXYwS3QyUEZZX3FJSmlncS1xRTRWS05fVEl4RHpOQlVhZm1mMWMzSDE1M1R4ZHdhbjdZZkMtcUdLZzRPTWJjUUU0XzRfZ2hmZERLWi1QdDg?oc=5",
-          "published_at": "2026-12-02T07:41:22+00:00",
-          "matching_terms": [
-            "afc",
-            "west"
+            "defensive",
+            "pro"
           ],
           "causation_verified": false
         }
@@ -4493,52 +4322,12 @@
       "status": "matched"
     }
   ],
-  "news_updated_at": "2026-12-02T14:36:03.900803+00:00",
+  "news_updated_at": "2026-12-03T16:49:11.573668+00:00",
   "news_note": "Public RSS headlines, time-window and keyword matches only; NOT proof of causation and NOT a trading signal.",
   "watchlist": {
-    "tec-mls-winner-2026-11-07-vwh": {
-      "title": "Major League Soccer Champion",
-      "last_valid": "2026-12-02T14:35:32.086467+00:00"
-    },
-    "tec-nfl-nfcwest-2027-01-10-w-sea": {
-      "title": "NFC West Division Winner",
-      "last_valid": "2026-12-02T14:35:32.086467+00:00"
-    },
-    "tec-nfl-nfcnorth-2027-01-10-w-chi": {
-      "title": "NFC North Division Winner",
-      "last_valid": "2026-12-02T14:35:32.086467+00:00"
-    },
-    "tec-nfl-afcwest-2027-01-10-w-kc": {
-      "title": "AFC West Division Winner",
-      "last_valid": "2026-12-02T14:35:32.086467+00:00"
-    },
-    "aachc-ufc-lightw-2026-12-31-champ-jusgae": {
-      "title": "UFC Lightweight Champion on Dec 31, 2026",
-      "last_valid": "2026-12-02T14:35:32.086467+00:00"
-    },
-    "aachc-ufc-middlew-2026-12-31-champ-israde": {
-      "title": "UFC Middleweight Champion on Dec 31, 2026",
-      "last_valid": "2026-12-02T14:35:32.086467+00:00"
-    },
-    "tec-nfl-nfcnorth-2027-01-10-w-det": {
-      "title": "NFC North Division Winner",
-      "last_valid": "2026-12-02T14:35:32.086467+00:00"
-    },
-    "tec-nfl-afcchamp-2027-01-31-w-kanchi": {
-      "title": "AFC Champion",
-      "last_valid": "2026-12-02T14:35:32.086467+00:00"
-    },
-    "tec-nfl-dpoy-2027-02-11-w-jefsim": {
+    "tec-nfl-dpoy-2027-02-11-w-quiwil": {
       "title": "Pro Football Defensive Player of the Year",
-      "last_valid": "2026-12-01T17:30:02.327191+00:00"
-    },
-    "aachc-ufc-welterw-2026-12-31-champ-islmak": {
-      "title": "UFC Welterweight Champion on Dec 31, 2026",
-      "last_valid": "2026-12-02T14:35:32.086467+00:00"
-    },
-    "aachc-ufc-featherw-2026-12-31-champ-dielop": {
-      "title": "UFC Featherweight Champion on Dec 31, 2026",
-      "last_valid": "2026-12-02T14:35:32.086467+00:00"
+      "last_valid": "2026-12-03T16:49:01.030780+00:00"
     }
   },
   "momentum_lookback_minutes": [
@@ -4549,7 +4338,7 @@
   "fee_verified_at": "2026-10-28",
   "account_link": {
     "status": "connected_read_only",
-    "checked_at": "2026-12-02T14:36:05.528942+00:00",
+    "checked_at": "2026-12-03T16:49:12.051215+00:00",
     "live_trading_enabled": false
   }
 }
