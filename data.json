@@ -4,13 +4,19 @@
   "strategy": "COST_ADJUSTED_MOMENTUM",
   "cash": 3000.0,
   "equity": 3000.0,
-  "last_scan": "2026-12-03T16:49:01.030780+00:00",
+  "last_scan": "2026-12-04T09:02:11.323059+00:00",
   "markets": [
     {
       "slug": "tec-nfl-dpoy-2027-02-11-w-quiwil",
       "title": "Pro Football Defensive Player of the Year",
       "bid": 0.01,
       "ask": 0.02
+    },
+    {
+      "slug": "aachc-ufc-bantamw-2026-12-31-champ-petyan",
+      "title": "UFC Bantamweight Champion on Dec 31, 2026",
+      "bid": 0.96,
+      "ask": 0.99
     }
   ],
   "trades": [],
@@ -20,21 +26,21 @@
     "eligible_markets": 30,
     "market_samples": [
       {
-        "slug": "tec-nfl-dpoy-2027-02-11-w-rasgar",
+        "slug": "aachc-ufc-featherw-2026-12-31-champ-yairod",
         "closed": false,
-        "endDate": "2027-02-26T04:00:00Z",
+        "endDate": "2027-01-15T04:00:00Z",
         "rejected": null
       },
       {
-        "slug": "tec-nfl-dpoy-2027-02-11-w-quimit",
+        "slug": "aachc-ufc-bantamw-2026-12-31-champ-petyan",
         "closed": false,
-        "endDate": "2027-02-26T04:00:00Z",
+        "endDate": "2027-01-15T04:00:00Z",
         "rejected": null
       },
       {
-        "slug": "tec-nfl-dpoy-2027-02-11-w-quiwil",
+        "slug": "aachc-ufc-bantamw-2026-12-31-champ-deifig",
         "closed": false,
-        "endDate": "2027-02-26T04:00:00Z",
+        "endDate": "2027-01-15T04:00:00Z",
         "rejected": null
       }
     ],
@@ -45,17 +51,17 @@
       "past_end": 0,
       "higher_fee_category": 0
     },
-    "watched_markets": 1,
-    "slugs_checked": 4,
-    "valid_quotes": 1,
+    "watched_markets": 2,
+    "slugs_checked": 5,
+    "valid_quotes": 2,
     "sample_errors": [
-      "tec-nfl-dpoy-2027-02-11-w-rasgar: no valid two-sided BBO",
-      "tec-nfl-dpoy-2027-02-11-w-quimit: no valid two-sided BBO",
-      "tec-nfl-dpoy-2027-02-11-w-patsur: no valid two-sided BBO"
+      "aachc-ufc-featherw-2026-12-31-champ-yairod: no valid two-sided BBO",
+      "aachc-ufc-bantamw-2026-12-31-champ-deifig: no valid two-sided BBO",
+      "aachc-ufc-bantamw-2026-12-31-champ-merdva: no valid two-sided BBO"
     ],
     "rate_limited": false
   },
-  "quotes_as_of": "2026-12-03T16:49:01.030780+00:00",
+  "quotes_as_of": "2026-12-04T09:02:11.323059+00:00",
   "peak_equity": 3000.0,
   "initial_capital": 3000.0,
   "virtual_deposits": 2000.0,
@@ -1143,12 +1149,6 @@
       {
         "mid": 0.015,
         "time": "2026-11-10T10:15:10.157072+00:00"
-      }
-    ],
-    "aachc-ufc-bantamw-2026-12-31-champ-petyan": [
-      {
-        "mid": 0.955,
-        "time": "2026-11-10T17:51:22.981466+00:00"
       }
     ],
     "aachc-ufc-bantamw-2026-12-31-champ-deifig": [
@@ -3995,16 +3995,30 @@
         "time": "2026-12-02T14:36:03.672185+00:00"
       }
     ],
+    "aachc-ufc-bantamw-2026-12-31-champ-petyan": [
+      {
+        "mid": 0.955,
+        "time": "2026-11-10T17:51:22.981466+00:00"
+      },
+      {
+        "mid": 0.975,
+        "time": "2026-12-04T09:02:24.615452+00:00"
+      }
+    ],
     "tec-nfl-dpoy-2027-02-11-w-quiwil": [
       {
         "mid": 0.015,
         "time": "2026-12-03T16:49:11.407767+00:00"
+      },
+      {
+        "mid": 0.015,
+        "time": "2026-12-04T09:02:24.615452+00:00"
       }
     ]
   },
   "max_drawdown_pct": 0.0,
   "paper_status": "ACTIVE",
-  "paper_updated_at": "2026-12-03T16:49:11.407767+00:00",
+  "paper_updated_at": "2026-12-04T09:02:24.615452+00:00",
   "pricing_note": "Taker fee theta=0.0695 per official schedule (verified 2026-10-28); 0.5% adverse slippage per side is an assumption. No depth, latency, news attribution or settlement. Stale marks are not executable.",
   "fee_model": "POLYMARKET_US_TAKER_P_TIMES_ONE_MINUS_P",
   "fee_theta": 0.0695,
@@ -4305,16 +4319,78 @@
   "news_context": [
     {
       "slug": "tec-nfl-dpoy-2027-02-11-w-quiwil",
-      "query": "player football pro defensive",
+      "query": "pro defensive football player",
       "articles": [
         {
-          "headline": "Haloti Ngata, All-Pro defensive tackle and Super Bowl champion for the Ravens, dies at 42 - AFRO News",
-          "source": "AFRO News",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObmVBdExOaTJ0Q0Y4R3QyNjR4Y3VoU0Jmb1pHbTlXVnRGaTNqdTFUeWtPSVFuT1NPMjZQa0dNSUloSnJNcEJWYUxidmNuUHRqOUZ4dV93Y1VMQ1dLZVlnbjhzOGVNSWlEOXVKMTJ1M0hlSDZtWFBDbDVKS3VFX3pvUWJPSy1SSkgwdHdMcXdrVTZaaGhVQ0xpT1djZ25SYTJPTm5Ia0l4SUI2bERCZ1Bmbi0xMGkydXpXRXBuZHRtXzBrUQ?oc=5",
-          "published_at": "2026-12-02T19:20:39+00:00",
+          "headline": "Chiefs DL George Karlaftis named AFC Defensive Player of the Month - Kansas City Star",
+          "source": "Kansas City Star",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zWFB5ZTN2MklIa3RLZVh6QTZMaElxU3E3eE1CY1ljWlZDRExOUVk2c3dLRWlTV2Rxd0lHenhCa1pXbU1BX0VoZEp6aW9GdFl3VXJMeWg5OVFMaDlpbnpoR1dDQmxqdw?oc=5",
+          "published_at": "2026-12-03T18:45:00+00:00",
           "matching_terms": [
             "defensive",
-            "pro"
+            "player"
+          ],
+          "causation_verified": false
+        },
+        {
+          "headline": "Harris named Big 12 defensive player of the year; defensive end is first Jayhawk to receive award since 2005 - KU Sports",
+          "source": "KU Sports",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNajVEMENKb1JDMzIxaDVSZlJDamVTZU5yNzVDYjY4U183aUNmUllXRUNyVnFEY0FnNWtTUU1LOXB6ZmhIdmpLY3VZclNYam45TVdoUUQ0dzhLS0NIaW4taDNYeklTTDRXRmp6RnozSENiUk9hTWI0dElPMG80dG1SRFRFQ3hpYWdHRHlnYzd3M3U4amhMQ3NoNUMtSm8tbk8wMEszejlmSFIzZVYzV3RrakQtR1FFUk1Lemc4SzVWRFZsaXM5c0MwVGxUMmF3NHM1V0ZuZXVIVEZMYnFsYXNUWnVma2R3NUprWWpTVXZPaHI0VTAtVklIbjRxWTJ4XzA?oc=5",
+          "published_at": "2026-12-03T18:02:16+00:00",
+          "matching_terms": [
+            "defensive",
+            "player"
+          ],
+          "causation_verified": false
+        },
+        {
+          "headline": "Bears DT Jeffery Simmons Named NFC Defensive Player of the Month - Yahoo Sports",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbGVDWW1HN2w1cm1QaVFsWEdqaDNXdTE0SzFPMmNRMkVBQk5ad3UxVjJ6VWpoWGRieHRhaTJuU3FzZnVjb3Jib0JCN1RJdFBjTDFCRHNoblBRUWJRbjZ1ZGNYcXVId20yQTlBSUdFaUhvbHRjMmxyZzFLSk9oRjZJVUpEWTg3aXpHZHRR?oc=5",
+          "published_at": "2026-12-03T22:02:38+00:00",
+          "matching_terms": [
+            "defensive",
+            "player"
+          ],
+          "causation_verified": false
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "slug": "aachc-ufc-bantamw-2026-12-31-champ-petyan",
+      "query": "ufc dec bantamweight champion",
+      "articles": [
+        {
+          "headline": "UFC’s Record-Setting Champion Ends 3-Year Absence To Face Merab Dvalishvili At RAF 18 - Yahoo Sports",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWE4SW9sZEVxQ04xZFVfcjh0VHdrQUJhVjBmcXF1aUhPa3hUaTdFZE5hUUlWZDIwTmVzd3hfYlNtNUNnN2FSeWJXQ3lST3V5UTlXQVlnY01SOF9rY3YxbW9rNFFyTDdoandCdEFEUVcteFd1MkJTYVJQc3M4OFR5eVVMbFl1WUZna3BNVVpB?oc=5",
+          "published_at": "2026-12-04T08:24:34+00:00",
+          "matching_terms": [
+            "champion",
+            "ufc"
+          ],
+          "causation_verified": false
+        },
+        {
+          "headline": "Demetrious Johnson to headline RAF 18 vs. fellow former UFC champion - Yahoo Sports",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRFNhXzJOb3pVTmRlNzVJaHVieS13WWFJSDlyNlZEWGtRQ3FYZWpSZ1o5TkxKWXkwNTFBZDNlWE41VmpUY2lOc3BzTlZ6ZVZZenAtRGVzRXlORVI4Wk93VGs1R25STXNoNU05eUlzOFNYdXJlOUcxQzhnbGhmQ1NGSGExb0JSaHdMb0Z3UHRmcks?oc=5",
+          "published_at": "2026-12-03T16:13:54+00:00",
+          "matching_terms": [
+            "champion",
+            "ufc"
+          ],
+          "causation_verified": false
+        },
+        {
+          "headline": "Merab Dvalishvili meets former UFC flyweight champion Demetrious Johnson at RAF 18 - Yahoo Sports",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRmJzR05TTFg2WEZuVi00TEYzNXQ0eGZXSXYtQmtVaU5nRnFFbEtTMWZNN1c1U3dhdUtZZ3o2ak5vMVR5V01Ba1lTTS1hSVRURHhQSmhzMWxGejF3T21wTzl1WDdvbWNKUnhCUldmcnNmbllGblgtalIzWW02WnJHdy1OUk8wWUVTOVVOOHBweEk?oc=5",
+          "published_at": "2026-12-03T16:30:00+00:00",
+          "matching_terms": [
+            "champion",
+            "ufc"
           ],
           "causation_verified": false
         }
@@ -4322,12 +4398,16 @@
       "status": "matched"
     }
   ],
-  "news_updated_at": "2026-12-03T16:49:11.573668+00:00",
+  "news_updated_at": "2026-12-04T09:02:24.716984+00:00",
   "news_note": "Public RSS headlines, time-window and keyword matches only; NOT proof of causation and NOT a trading signal.",
   "watchlist": {
     "tec-nfl-dpoy-2027-02-11-w-quiwil": {
       "title": "Pro Football Defensive Player of the Year",
-      "last_valid": "2026-12-03T16:49:01.030780+00:00"
+      "last_valid": "2026-12-04T09:02:11.323059+00:00"
+    },
+    "aachc-ufc-bantamw-2026-12-31-champ-petyan": {
+      "title": "UFC Bantamweight Champion on Dec 31, 2026",
+      "last_valid": "2026-12-04T09:02:11.323059+00:00"
     }
   },
   "momentum_lookback_minutes": [
@@ -4338,7 +4418,7 @@
   "fee_verified_at": "2026-10-28",
   "account_link": {
     "status": "connected_read_only",
-    "checked_at": "2026-12-03T16:49:12.051215+00:00",
+    "checked_at": "2026-12-04T09:02:25.619074+00:00",
     "live_trading_enabled": false
   }
 }
