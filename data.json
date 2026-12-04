@@ -4,7 +4,7 @@
   "strategy": "COST_ADJUSTED_MOMENTUM",
   "cash": 3000.0,
   "equity": 3000.0,
-  "last_scan": "2026-12-04T09:02:11.323059+00:00",
+  "last_scan": "2026-12-04T17:51:53.685357+00:00",
   "markets": [
     {
       "slug": "tec-nfl-dpoy-2027-02-11-w-quiwil",
@@ -26,21 +26,21 @@
     "eligible_markets": 30,
     "market_samples": [
       {
-        "slug": "aachc-ufc-featherw-2026-12-31-champ-yairod",
+        "slug": "tec-nfl-dpoy-2027-02-11-w-rasgar",
         "closed": false,
-        "endDate": "2027-01-15T04:00:00Z",
+        "endDate": "2027-02-26T04:00:00Z",
         "rejected": null
       },
       {
-        "slug": "aachc-ufc-bantamw-2026-12-31-champ-petyan",
+        "slug": "tec-nfl-dpoy-2027-02-11-w-quimit",
         "closed": false,
-        "endDate": "2027-01-15T04:00:00Z",
+        "endDate": "2027-02-26T04:00:00Z",
         "rejected": null
       },
       {
-        "slug": "aachc-ufc-bantamw-2026-12-31-champ-deifig",
+        "slug": "tec-nfl-dpoy-2027-02-11-w-quiwil",
         "closed": false,
-        "endDate": "2027-01-15T04:00:00Z",
+        "endDate": "2027-02-26T04:00:00Z",
         "rejected": null
       }
     ],
@@ -52,16 +52,17 @@
       "higher_fee_category": 0
     },
     "watched_markets": 2,
-    "slugs_checked": 5,
+    "slugs_checked": 6,
     "valid_quotes": 2,
     "sample_errors": [
-      "aachc-ufc-featherw-2026-12-31-champ-yairod: no valid two-sided BBO",
-      "aachc-ufc-bantamw-2026-12-31-champ-deifig: no valid two-sided BBO",
-      "aachc-ufc-bantamw-2026-12-31-champ-merdva: no valid two-sided BBO"
+      "tec-nfl-dpoy-2027-02-11-w-rasgar: no valid two-sided BBO",
+      "tec-nfl-dpoy-2027-02-11-w-quimit: no valid two-sided BBO",
+      "tec-nfl-dpoy-2027-02-11-w-patsur: no valid two-sided BBO",
+      "tec-nfl-dpoy-2027-02-11-w-nolsmi: no valid two-sided BBO"
     ],
     "rate_limited": false
   },
-  "quotes_as_of": "2026-12-04T09:02:11.323059+00:00",
+  "quotes_as_of": "2026-12-04T17:51:53.685357+00:00",
   "peak_equity": 3000.0,
   "initial_capital": 3000.0,
   "virtual_deposits": 2000.0,
@@ -4003,6 +4004,10 @@
       {
         "mid": 0.975,
         "time": "2026-12-04T09:02:24.615452+00:00"
+      },
+      {
+        "mid": 0.975,
+        "time": "2026-12-04T17:52:09.823053+00:00"
       }
     ],
     "tec-nfl-dpoy-2027-02-11-w-quiwil": [
@@ -4013,12 +4018,16 @@
       {
         "mid": 0.015,
         "time": "2026-12-04T09:02:24.615452+00:00"
+      },
+      {
+        "mid": 0.015,
+        "time": "2026-12-04T17:52:09.823053+00:00"
       }
     ]
   },
   "max_drawdown_pct": 0.0,
   "paper_status": "ACTIVE",
-  "paper_updated_at": "2026-12-04T09:02:24.615452+00:00",
+  "paper_updated_at": "2026-12-04T17:52:09.823053+00:00",
   "pricing_note": "Taker fee theta=0.0695 per official schedule (verified 2026-10-28); 0.5% adverse slippage per side is an assumption. No depth, latency, news attribution or settlement. Stale marks are not executable.",
   "fee_model": "POLYMARKET_US_TAKER_P_TIMES_ONE_MINUS_P",
   "fee_theta": 0.0695,
@@ -4319,12 +4328,12 @@
   "news_context": [
     {
       "slug": "tec-nfl-dpoy-2027-02-11-w-quiwil",
-      "query": "pro defensive football player",
+      "query": "player defensive football pro",
       "articles": [
         {
-          "headline": "Chiefs DL George Karlaftis named AFC Defensive Player of the Month - Kansas City Star",
-          "source": "Kansas City Star",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zWFB5ZTN2MklIa3RLZVh6QTZMaElxU3E3eE1CY1ljWlZDRExOUVk2c3dLRWlTV2Rxd0lHenhCa1pXbU1BX0VoZEp6aW9GdFl3VXJMeWg5OVFMaDlpbnpoR1dDQmxqdw?oc=5",
+          "headline": "Chiefs DL George Karlaftis named AFC Defensive Player of the Month - Chiefs Wire",
+          "source": "Chiefs Wire",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcGNDUzBYNUsxWHFrUTZsc3FDVGJTcVo4azhxOHUyUm9rOXZkOTVwN0h5NWpqYTlCZXRLWmF2cjlJcG9sdmJiWmpLblQ3Sm4weTgtYk84Z1p4WE9QX0NWcWR3cUdBVjZxU2Fwc2hjNkJGd1hvTHJCdEkwalI3THFmZ0JDaTRJM3AyV2NKaW5WMjh5S0NKY0d4NUZZLWczTnNuM2Q0VmFmZzJTdi1LR0RxYkt2Z2twd3BKekptVjBpNlBMVkUxdXNuTWJzZHZGWUd4bHBQMkJRTjExdk00alB6R1BEWVBPNk5KSW5qT0dGRQ?oc=5",
           "published_at": "2026-12-03T18:45:00+00:00",
           "matching_terms": [
             "defensive",
@@ -4333,10 +4342,10 @@
           "causation_verified": false
         },
         {
-          "headline": "Harris named Big 12 defensive player of the year; defensive end is first Jayhawk to receive award since 2005 - KU Sports",
-          "source": "KU Sports",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNajVEMENKb1JDMzIxaDVSZlJDamVTZU5yNzVDYjY4U183aUNmUllXRUNyVnFEY0FnNWtTUU1LOXB6ZmhIdmpLY3VZclNYam45TVdoUUQ0dzhLS0NIaW4taDNYeklTTDRXRmp6RnozSENiUk9hTWI0dElPMG80dG1SRFRFQ3hpYWdHRHlnYzd3M3U4amhMQ3NoNUMtSm8tbk8wMEszejlmSFIzZVYzV3RrakQtR1FFUk1Lemc4SzVWRFZsaXM5c0MwVGxUMmF3NHM1V0ZuZXVIVEZMYnFsYXNUWnVma2R3NUprWWpTVXZPaHI0VTAtVklIbjRxWTJ4XzA?oc=5",
-          "published_at": "2026-12-03T18:02:16+00:00",
+          "headline": "Bears' Jeffery Simmons named NFC Defensive Player of the Month - NBC 5 Chicago",
+          "source": "NBC 5 Chicago",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWnBRRXYzU3BCcnMzTmxidG4xY2VJY1BIQ01YVS1McHNSclZOZlVfenU2Z1F0SGktXzVFQ2FDSmpoS3oyRUFVU0xRX3lXZXNGelljazdRVy10RjFrWGotd0VkWHF2R3kwOUJjZEtESzhTUllncXpCTlRlaWpvM0tqRWV1RExrb2kycVFnZmxrQ0drWkw1SG00RUZlcl82bmg2ZGZrZU9SNFpQNkV50gG0AUFVX3lxTE5sREhHWllBQXViUDN5UC1hSFNrdGlUbXprQnBTMzBIbVZwNnlDUUhtT29QeGxaVURUblpGN0o3REJOM3lnUFQtV2ROXzNfRlV0Q0V5U2ZaVzZuZ2JnamRpSzdPNVBCREFxVWxuVFAwNFYxYWNmS3c4OWhLaVhQZEUxMzhQeF9lWDN0YVA1a0lUNGpDa3oybWZzX0g1MndhazlJeEM1TlZ",
+          "published_at": "2026-12-03T18:27:13+00:00",
           "matching_terms": [
             "defensive",
             "player"
@@ -4359,12 +4368,12 @@
     },
     {
       "slug": "aachc-ufc-bantamw-2026-12-31-champ-petyan",
-      "query": "ufc dec bantamweight champion",
+      "query": "ufc bantamweight champion dec",
       "articles": [
         {
-          "headline": "UFC’s Record-Setting Champion Ends 3-Year Absence To Face Merab Dvalishvili At RAF 18 - Yahoo Sports",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWE4SW9sZEVxQ04xZFVfcjh0VHdrQUJhVjBmcXF1aUhPa3hUaTdFZE5hUUlWZDIwTmVzd3hfYlNtNUNnN2FSeWJXQ3lST3V5UTlXQVlnY01SOF9rY3YxbW9rNFFyTDdoandCdEFEUVcteFd1MkJTYVJQc3M4OFR5eVVMbFl1WUZna3BNVVpB?oc=5",
+          "headline": "UFC’s Record-Setting Champion Ends 3-Year Absence To Face Merab Dvalishvili At RAF 18 - Yahoo",
+          "source": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb0d6eWdOSzQ0d2cyU2VzNUpjZHJiV19tM29tdkRrTHI3R1NDa2cyZnVHX3NWUlMyUkxhRmRaRlZSeF92M2hfcjF0MHhtSEpSNlI5UWtmWER5WWdNdHhCZUlnY0J4UDdXVkJDckc3aGpPTmtQcmlYOVhEVXZDcFZnc2V4dkg2QQ?oc=5",
           "published_at": "2026-12-04T08:24:34+00:00",
           "matching_terms": [
             "champion",
@@ -4373,21 +4382,10 @@
           "causation_verified": false
         },
         {
-          "headline": "Demetrious Johnson to headline RAF 18 vs. fellow former UFC champion - Yahoo Sports",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRFNhXzJOb3pVTmRlNzVJaHVieS13WWFJSDlyNlZEWGtRQ3FYZWpSZ1o5TkxKWXkwNTFBZDNlWE41VmpUY2lOc3BzTlZ6ZVZZenAtRGVzRXlORVI4Wk93VGs1R25STXNoNU05eUlzOFNYdXJlOUcxQzhnbGhmQ1NGSGExb0JSaHdMb0Z3UHRmcks?oc=5",
-          "published_at": "2026-12-03T16:13:54+00:00",
-          "matching_terms": [
-            "champion",
-            "ufc"
-          ],
-          "causation_verified": false
-        },
-        {
-          "headline": "Merab Dvalishvili meets former UFC flyweight champion Demetrious Johnson at RAF 18 - Yahoo Sports",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRmJzR05TTFg2WEZuVi00TEYzNXQ0eGZXSXYtQmtVaU5nRnFFbEtTMWZNN1c1U3dhdUtZZ3o2ak5vMVR5V01Ba1lTTS1hSVRURHhQSmhzMWxGejF3T21wTzl1WDdvbWNKUnhCUldmcnNmbllGblgtalIzWW02WnJHdy1OUk8wWUVTOVVOOHBweEk?oc=5",
-          "published_at": "2026-12-03T16:30:00+00:00",
+          "headline": "Cris Cyborg making her RAF debut against former UFC Champion - NewsBreak: Local News & Alerts",
+          "source": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOckprUkZxS0RHcVZoUk8tUUlVSnBZM2NFa0dzVFJhanFhVHZqQVFBbDZ1S1hWT0Flci1VU29WblpIa1l4MmMzc25uYWV3MjIxRE5EV1cxdERONlNnTGpPeFBoTEprSTNCclJvVmtjRU41RGRpOVRVbGlXZ1FWcXBNUGlCSktLb09HOVJjQUxrNVU0bnByREJfS0I5Uk1qT3Z0ZVVIa2ptNXhKaEZqYVkzbG1wUUZCYkpvZmtraw?oc=5",
+          "published_at": "2026-12-04T09:54:24+00:00",
           "matching_terms": [
             "champion",
             "ufc"
@@ -4398,16 +4396,16 @@
       "status": "matched"
     }
   ],
-  "news_updated_at": "2026-12-04T09:02:24.716984+00:00",
+  "news_updated_at": "2026-12-04T17:52:10.079455+00:00",
   "news_note": "Public RSS headlines, time-window and keyword matches only; NOT proof of causation and NOT a trading signal.",
   "watchlist": {
     "tec-nfl-dpoy-2027-02-11-w-quiwil": {
       "title": "Pro Football Defensive Player of the Year",
-      "last_valid": "2026-12-04T09:02:11.323059+00:00"
+      "last_valid": "2026-12-04T17:51:53.685357+00:00"
     },
     "aachc-ufc-bantamw-2026-12-31-champ-petyan": {
       "title": "UFC Bantamweight Champion on Dec 31, 2026",
-      "last_valid": "2026-12-04T09:02:11.323059+00:00"
+      "last_valid": "2026-12-04T17:51:53.685357+00:00"
     }
   },
   "momentum_lookback_minutes": [
@@ -4418,7 +4416,7 @@
   "fee_verified_at": "2026-10-28",
   "account_link": {
     "status": "connected_read_only",
-    "checked_at": "2026-12-04T09:02:25.619074+00:00",
+    "checked_at": "2026-12-04T17:52:10.722613+00:00",
     "live_trading_enabled": false
   }
 }
