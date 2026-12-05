@@ -4,13 +4,37 @@
   "strategy": "COST_ADJUSTED_MOMENTUM",
   "cash": 3000.0,
   "equity": 3000.0,
-  "last_scan": "2026-12-05T00:14:53.407179+00:00",
+  "last_scan": "2026-12-05T07:47:23.587906+00:00",
   "markets": [
     {
       "slug": "aachc-ufc-bantamw-2026-12-31-champ-petyan",
       "title": "UFC Bantamweight Champion on Dec 31, 2026",
-      "bid": 0.95,
+      "bid": 0.96,
       "ask": 0.99
+    },
+    {
+      "slug": "tec-nfl-dpoy-2027-02-11-w-quiwil",
+      "title": "Pro Football Defensive Player of the Year",
+      "bid": 0.01,
+      "ask": 0.02
+    },
+    {
+      "slug": "tec-nfl-afcnorth-2027-01-10-w-cle",
+      "title": "AFC North Division Winner",
+      "bid": 0.03,
+      "ask": 0.05
+    },
+    {
+      "slug": "tec-nfl-afcsouth-2027-01-10-w-jax",
+      "title": "AFC South Division Winner",
+      "bid": 0.92,
+      "ask": 0.93
+    },
+    {
+      "slug": "tec-nfl-afcnorth-2027-01-10-w-cin",
+      "title": "AFC North Division Winner",
+      "bid": 0.87,
+      "ask": 0.88
     }
   ],
   "trades": [],
@@ -20,21 +44,21 @@
     "eligible_markets": 30,
     "market_samples": [
       {
-        "slug": "aachc-ufc-featherw-2026-12-31-champ-yairod",
+        "slug": "tec-nfl-afcnorth-2027-01-10-w-cle",
         "closed": false,
-        "endDate": "2027-01-15T04:00:00Z",
+        "endDate": "2027-01-25T04:00:00Z",
         "rejected": null
       },
       {
-        "slug": "aachc-ufc-bantamw-2026-12-31-champ-petyan",
+        "slug": "tec-nfl-afcsouth-2027-01-10-w-jax",
         "closed": false,
-        "endDate": "2027-01-15T04:00:00Z",
+        "endDate": "2027-01-25T04:00:00Z",
         "rejected": null
       },
       {
-        "slug": "aachc-ufc-bantamw-2026-12-31-champ-deifig",
+        "slug": "tec-nfl-afcnorth-2027-01-10-w-cin",
         "closed": false,
-        "endDate": "2027-01-15T04:00:00Z",
+        "endDate": "2027-01-25T04:00:00Z",
         "rejected": null
       }
     ],
@@ -45,18 +69,15 @@
       "past_end": 0,
       "higher_fee_category": 0
     },
-    "watched_markets": 2,
+    "watched_markets": 5,
     "slugs_checked": 6,
-    "valid_quotes": 1,
+    "valid_quotes": 5,
     "sample_errors": [
-      "tec-nfl-dpoy-2027-02-11-w-quiwil: no valid two-sided BBO",
-      "aachc-ufc-featherw-2026-12-31-champ-yairod: no valid two-sided BBO",
-      "aachc-ufc-bantamw-2026-12-31-champ-deifig: no valid two-sided BBO",
-      "aachc-ufc-bantamw-2026-12-31-champ-merdva: no valid two-sided BBO"
+      "tec-nfl-afcsouth-2027-01-10-w-ind: no valid two-sided BBO"
     ],
     "rate_limited": false
   },
-  "quotes_as_of": "2026-12-05T00:14:53.407179+00:00",
+  "quotes_as_of": "2026-12-05T07:47:23.587906+00:00",
   "peak_equity": 3000.0,
   "initial_capital": 3000.0,
   "virtual_deposits": 2000.0,
@@ -4002,6 +4023,10 @@
       {
         "mid": 0.015,
         "time": "2026-12-04T17:52:09.823053+00:00"
+      },
+      {
+        "mid": 0.015,
+        "time": "2026-12-05T07:47:38.841755+00:00"
       }
     ],
     "aachc-ufc-bantamw-2026-12-31-champ-petyan": [
@@ -4020,12 +4045,34 @@
       {
         "mid": 0.97,
         "time": "2026-12-05T00:15:09.000203+00:00"
+      },
+      {
+        "mid": 0.975,
+        "time": "2026-12-05T07:47:38.841755+00:00"
+      }
+    ],
+    "tec-nfl-afcnorth-2027-01-10-w-cle": [
+      {
+        "mid": 0.04,
+        "time": "2026-12-05T07:47:38.841755+00:00"
+      }
+    ],
+    "tec-nfl-afcsouth-2027-01-10-w-jax": [
+      {
+        "mid": 0.925,
+        "time": "2026-12-05T07:47:38.841755+00:00"
+      }
+    ],
+    "tec-nfl-afcnorth-2027-01-10-w-cin": [
+      {
+        "mid": 0.875,
+        "time": "2026-12-05T07:47:38.841755+00:00"
       }
     ]
   },
   "max_drawdown_pct": 0.0,
   "paper_status": "ACTIVE",
-  "paper_updated_at": "2026-12-05T00:15:09.000203+00:00",
+  "paper_updated_at": "2026-12-05T07:47:38.841755+00:00",
   "pricing_note": "Taker fee theta=0.0695 per official schedule (verified 2026-10-28); 0.5% adverse slippage per side is an assumption. No depth, latency, news attribution or settlement. Stale marks are not executable.",
   "fee_model": "POLYMARKET_US_TAKER_P_TIMES_ONE_MINUS_P",
   "fee_theta": 0.0695,
@@ -4326,55 +4373,47 @@
   "news_context": [
     {
       "slug": "aachc-ufc-bantamw-2026-12-31-champ-petyan",
-      "query": "champion dec ufc bantamweight",
-      "articles": [
-        {
-          "headline": "UFC’s Record-Setting Champion Ends 3-Year Absence To Face Merab Dvalishvili At RAF 18 - Yahoo Sports",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWE4SW9sZEVxQ04xZFVfcjh0VHdrQUJhVjBmcXF1aUhPa3hUaTdFZE5hUUlWZDIwTmVzd3hfYlNtNUNnN2FSeWJXQ3lST3V5UTlXQVlnY01SOF9rY3YxbW9rNFFyTDdoandCdEFEUVcteFd1MkJTYVJQc3M4OFR5eVVMbFl1WUZna3BNVVpB?oc=5",
-          "published_at": "2026-12-04T08:24:34+00:00",
-          "matching_terms": [
-            "champion",
-            "ufc"
-          ],
-          "causation_verified": false
-        },
-        {
-          "headline": "Sean O'Malley Reveals the Mindset That Made Him a UFC Champion - MMA Sucka",
-          "source": "MMA Sucka",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWhGLThXODJXSHFmcnNaV3RHUkRjODZ6Ym1LV1FHbjRUVjlLUzNsQ2pacTI2dHZCV3hQMjltdWZXZm00T1l4amtpTVROWXVtYVQtRjFpejJxLTR3SzNKdXVmeW5BMVZqNVZCNUJ2b1JMRzBMUGluVkVMOUcxT3hCclNQeEV5clFYVWVSNTdUQjJLQQ?oc=5",
-          "published_at": "2026-12-04T02:23:46+00:00",
-          "matching_terms": [
-            "champion",
-            "ufc"
-          ],
-          "causation_verified": false
-        },
-        {
-          "headline": "UFC’s Record-Setting Champion Ends 3-Year Absence To Face Merab Dvalishvili At RAF 18 - Forbes",
-          "source": "Forbes",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWDBmc3ZlWE9pS0NkWTQycFlzX3BRb1JtUWZDY09HRWE0TjVwd0tMTEw3SElRdkJNM0hfV1E5XzFNRnBONG5IQlVjNTNBekVHbzE0bWxhZGVacnY5VnowTnBVRzBtemY3bTg0MDRJUUFaY2htaTdydlBfaDE0UTRiSFF1dVZQRmFfa000VFltNUJMOEVMUWtLcVpvMGM0R2xrMmdwaTdmZWozYWttUG9YTTZiYWYxVnRRN2FYbkJMSVc2N053UkdZ?oc=5",
-          "published_at": "2026-12-04T08:24:34+00:00",
-          "matching_terms": [
-            "champion",
-            "ufc"
-          ],
-          "causation_verified": false
-        }
-      ],
-      "status": "matched"
+      "status": "unavailable",
+      "error": "HTTPError"
+    },
+    {
+      "slug": "tec-nfl-dpoy-2027-02-11-w-quiwil",
+      "status": "unavailable",
+      "error": "HTTPError"
+    },
+    {
+      "slug": "tec-nfl-afcnorth-2027-01-10-w-cle",
+      "status": "unavailable",
+      "error": "TimeoutError"
+    },
+    {
+      "slug": "tec-nfl-afcsouth-2027-01-10-w-jax",
+      "status": "unavailable",
+      "error": "TimeoutError"
     }
   ],
-  "news_updated_at": "2026-12-05T00:15:09.089927+00:00",
+  "news_updated_at": "2026-12-05T07:47:39.060604+00:00",
   "news_note": "Public RSS headlines, time-window and keyword matches only; NOT proof of causation and NOT a trading signal.",
   "watchlist": {
     "tec-nfl-dpoy-2027-02-11-w-quiwil": {
       "title": "Pro Football Defensive Player of the Year",
-      "last_valid": "2026-12-04T17:51:53.685357+00:00"
+      "last_valid": "2026-12-05T07:47:23.587906+00:00"
     },
     "aachc-ufc-bantamw-2026-12-31-champ-petyan": {
       "title": "UFC Bantamweight Champion on Dec 31, 2026",
-      "last_valid": "2026-12-05T00:14:53.407179+00:00"
+      "last_valid": "2026-12-05T07:47:23.587906+00:00"
+    },
+    "tec-nfl-afcnorth-2027-01-10-w-cle": {
+      "title": "AFC North Division Winner",
+      "last_valid": "2026-12-05T07:47:23.587906+00:00"
+    },
+    "tec-nfl-afcsouth-2027-01-10-w-jax": {
+      "title": "AFC South Division Winner",
+      "last_valid": "2026-12-05T07:47:23.587906+00:00"
+    },
+    "tec-nfl-afcnorth-2027-01-10-w-cin": {
+      "title": "AFC North Division Winner",
+      "last_valid": "2026-12-05T07:47:23.587906+00:00"
     }
   },
   "momentum_lookback_minutes": [
@@ -4385,7 +4424,7 @@
   "fee_verified_at": "2026-10-28",
   "account_link": {
     "status": "connected_read_only",
-    "checked_at": "2026-12-05T00:15:09.597772+00:00",
+    "checked_at": "2026-12-05T07:48:05.545832+00:00",
     "live_trading_enabled": false
   }
 }
