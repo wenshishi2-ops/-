@@ -4,7 +4,7 @@
   "strategy": "COST_ADJUSTED_MOMENTUM",
   "cash": 3000.0,
   "equity": 3000.0,
-  "last_scan": "2026-12-09T21:49:44.360497+00:00",
+  "last_scan": "2026-12-10T09:59:43.886972+00:00",
   "markets": [
     {
       "slug": "aachc-ufc-bantamw-2026-12-31-champ-petyan",
@@ -39,8 +39,8 @@
     {
       "slug": "tec-nfl-nfcnorth-2027-01-10-w-min",
       "title": "NFC North Division Winner",
-      "bid": 0.29,
-      "ask": 0.3
+      "bid": 0.3,
+      "ask": 0.31
     },
     {
       "slug": "aachc-ufc-lightw-2026-12-31-champ-islmak",
@@ -51,7 +51,7 @@
     {
       "slug": "tec-nfl-nfcchamp-2027-01-31-w-lar",
       "title": "NFC Champion",
-      "bid": 0.05,
+      "bid": 0.04,
       "ask": 0.06
     }
   ],
@@ -62,21 +62,21 @@
     "eligible_markets": 30,
     "market_samples": [
       {
-        "slug": "tec-nfl-afcnorth-2027-01-10-w-bal",
+        "slug": "aachc-ufc-lightw-2026-12-31-champ-alevol",
         "closed": false,
-        "endDate": "2027-01-25T04:00:00Z",
+        "endDate": "2027-01-15T04:00:00Z",
         "rejected": null
       },
       {
-        "slug": "tec-nfl-nfcwest-2027-01-10-w-sf",
+        "slug": "aachc-ufc-lightheavyw-2026-12-31-champ-khachi",
         "closed": false,
-        "endDate": "2027-01-25T04:00:00Z",
+        "endDate": "2027-01-15T04:00:00Z",
         "rejected": null
       },
       {
-        "slug": "tec-nfl-nfcnorth-2027-01-10-w-min",
+        "slug": "aachc-ufc-lightw-2026-12-31-champ-armtsa",
         "closed": false,
-        "endDate": "2027-01-25T04:00:00Z",
+        "endDate": "2027-01-15T04:00:00Z",
         "rejected": null
       }
     ],
@@ -91,14 +91,14 @@
     "slugs_checked": 12,
     "valid_quotes": 8,
     "sample_errors": [
-      "tec-nfl-afcnorth-2027-01-10-w-bal: no valid two-sided BBO",
-      "tec-nfl-nfcwest-2027-01-10-w-lar: no valid two-sided BBO",
-      "tec-nfl-nfcnorth-2027-01-10-w-gb: no valid two-sided BBO",
-      "tec-nfl-nfcwest-2027-01-10-w-sea: no valid two-sided BBO"
+      "aachc-ufc-lightw-2026-12-31-champ-alevol: no valid two-sided BBO",
+      "aachc-ufc-lightheavyw-2026-12-31-champ-khachi: no valid two-sided BBO",
+      "aachc-ufc-lightw-2026-12-31-champ-armtsa: no valid two-sided BBO",
+      "aachc-ufc-heavyw-2026-12-31-champ-joshok: no valid two-sided BBO"
     ],
     "rate_limited": false
   },
-  "quotes_as_of": "2026-12-09T21:49:44.360497+00:00",
+  "quotes_as_of": "2026-12-10T09:59:43.886972+00:00",
   "peak_equity": 3000.0,
   "initial_capital": 3000.0,
   "virtual_deposits": 2000.0,
@@ -4080,6 +4080,10 @@
       {
         "mid": 0.055,
         "time": "2026-12-09T21:50:16.074529+00:00"
+      },
+      {
+        "mid": 0.05,
+        "time": "2026-12-10T10:00:14.731908+00:00"
       }
     ],
     "aachc-ufc-lightw-2026-12-31-champ-islmak": [
@@ -4118,6 +4122,10 @@
       {
         "mid": 0.015,
         "time": "2026-12-09T21:50:16.074529+00:00"
+      },
+      {
+        "mid": 0.015,
+        "time": "2026-12-10T10:00:14.731908+00:00"
       }
     ],
     "tec-nfl-nfcnorth-2027-01-10-w-min": [
@@ -4168,6 +4176,10 @@
       {
         "mid": 0.295,
         "time": "2026-12-09T21:50:16.074529+00:00"
+      },
+      {
+        "mid": 0.305,
+        "time": "2026-12-10T10:00:14.731908+00:00"
       }
     ],
     "aachc-ufc-bantamw-2026-12-31-champ-petyan": [
@@ -4238,6 +4250,10 @@
       {
         "mid": 0.975,
         "time": "2026-12-09T21:50:16.074529+00:00"
+      },
+      {
+        "mid": 0.975,
+        "time": "2026-12-10T10:00:14.731908+00:00"
       }
     ],
     "tec-nfl-afcnorth-2027-01-10-w-cle": [
@@ -4292,6 +4308,10 @@
       {
         "mid": 0.11499999999999999,
         "time": "2026-12-09T21:50:16.074529+00:00"
+      },
+      {
+        "mid": 0.11499999999999999,
+        "time": "2026-12-10T10:00:14.731908+00:00"
       }
     ],
     "tec-nfl-afcsouth-2027-01-10-w-jax": [
@@ -4346,6 +4366,10 @@
       {
         "mid": 0.955,
         "time": "2026-12-09T21:50:16.074529+00:00"
+      },
+      {
+        "mid": 0.955,
+        "time": "2026-12-10T10:00:14.731908+00:00"
       }
     ],
     "tec-nfl-afcnorth-2027-01-10-w-cin": [
@@ -4400,6 +4424,10 @@
       {
         "mid": 0.625,
         "time": "2026-12-09T21:50:16.074529+00:00"
+      },
+      {
+        "mid": 0.625,
+        "time": "2026-12-10T10:00:14.731908+00:00"
       }
     ],
     "tec-nfl-nfcwest-2027-01-10-w-sf": [
@@ -4446,12 +4474,16 @@
       {
         "mid": 0.985,
         "time": "2026-12-09T21:50:16.074529+00:00"
+      },
+      {
+        "mid": 0.985,
+        "time": "2026-12-10T10:00:14.731908+00:00"
       }
     ]
   },
   "max_drawdown_pct": 0.0,
   "paper_status": "ACTIVE",
-  "paper_updated_at": "2026-12-09T21:50:16.074529+00:00",
+  "paper_updated_at": "2026-12-10T10:00:14.731908+00:00",
   "pricing_note": "Taker fee theta=0.0695 per official schedule (verified 2026-10-28); 0.5% adverse slippage per side is an assumption. No depth, latency, news attribution or settlement. Stale marks are not executable.",
   "fee_model": "POLYMARKET_US_TAKER_P_TIMES_ONE_MINUS_P",
   "fee_theta": 0.0695,
@@ -4752,7 +4784,7 @@
   "news_context": [
     {
       "slug": "aachc-ufc-bantamw-2026-12-31-champ-petyan",
-      "query": "ufc champion bantamweight dec",
+      "query": "ufc bantamweight champion dec",
       "articles": [
         {
           "headline": "Former bantamweight champion’s retirement bout announced for UFC Cleveland - Yahoo Sports",
@@ -4771,48 +4803,12 @@
     },
     {
       "slug": "tec-nfl-afcnorth-2027-01-10-w-cle",
-      "query": "division afc north",
-      "articles": [
-        {
-          "headline": "AFC North Weekly Roundup: Bengals lose control as the division race tightens - stripehype.com",
-          "source": "stripehype.com",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPamFKS0MyUnRXTHNwdjUyLWF2NVBZOVBxZkxESHhycTVPWGxlUDJnaGpOdzlhbHc1SkZQWk9EUFdNMkVBVFo5dXlOZ09neG1pWUpZMHYwRHV1Rk5kZzFkM3ZUU1VkbXN2czNzMGxPSlVGQjgyWnNQNFdKRU9mb0xPU2xOblY1b1R4SC1PVUNZQ3JuM0RMcDE1NHN3Z2RpWXBvZ000U0lUWGpoUnduOVE5SQ?oc=5",
-          "published_at": "2026-12-09T17:30:00+00:00",
-          "matching_terms": [
-            "afc",
-            "division",
-            "north"
-          ],
-          "causation_verified": false
-        },
-        {
-          "headline": "AFC North Week 14 power rankings: Steelers dethrone Bengals with Browns' help - Still Curtain",
-          "source": "Still Curtain",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdndDbG1raUZQTEhxcTlUM2dqV0x2QXFfbmFYUVVBN0JtWEZ2Y3FmcVFzUEFrLW0wVUJrbWY0MzRqcWgtR0xXaTlpcWJGb01Ja0lBdW9tSzVhX3F2a21BSXl5WW56NXRYcUhOaWZBWHBLNElRZmxBa091cW1XbGVHSUhCbUhsVkdDaGtsLWdhY1JHejl0M0E4RzY3Wi1VbTlIckpxUEo4dFByMUcwNkZ2ZDNkaTdDUi05cjBfb04yRExPUjM5aWc?oc=5",
-          "published_at": "2026-12-09T17:09:00+00:00",
-          "matching_terms": [
-            "afc",
-            "north"
-          ],
-          "causation_verified": false
-        },
-        {
-          "headline": "Steelers Week 14 Playoff Probabilities: How a Win in Jacksonville Shifts the AFC North Race - Yahoo Sports",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWU5hYzIyUERpNGs1YkpxcDB0Vi12Rm8xMmN6MTdQbjlTMTVob3NHajUwejJ2bGI4TU00X0lGLUdlMmNLSHNkT1JfaUFzOUxvdFVzVVFQWFFub1JpNzY2SnJCLWhocDhZdl9HRWdOYllGdl9acmxNVU1mZ29ZcDJKdnBzZkNCa3YyQUNWSDZJaVdMcXNJSkE?oc=5",
-          "published_at": "2026-12-09T16:00:00+00:00",
-          "matching_terms": [
-            "afc",
-            "north"
-          ],
-          "causation_verified": false
-        }
-      ],
-      "status": "matched"
+      "status": "unavailable",
+      "error": "HTTPError"
     },
     {
       "slug": "tec-nfl-afcsouth-2027-01-10-w-jax",
-      "query": "division afc south",
+      "query": "south afc division",
       "articles": [
         {
           "headline": "AFC South power rankings: Texans, Jaguars collapses don't help Colts - Horseshoe Heroes",
@@ -4824,56 +4820,45 @@
             "south"
           ],
           "causation_verified": false
-        },
-        {
-          "headline": "Panthers STILL CONTROL the NFC South! Is Carolina's Division Lead in DANGER?! - WGRZ",
-          "source": "WGRZ",
-          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQUHpXSl9kRWhXVm5GRmV4ckdJbXNRVmNmOFc0d3NrTXQ2andCdDFmTEl4SlgtV2hYZENCZFNSNTVBTnBET2hLb1lyeEJ1UWowU2JqOGpmYWFiVmk3SWtKb2tWYkI5enV1dHp1c1JQT19IUmlRcnNDMHp2NHJ4dzRVTUN4cWdWYURZaEEwSnFNb0hyUVFzUnBOVllaYzV4THJBejhKQ1RhQkp3akJCTVhXSzdjejMxanJvM1lvNGhzNXN1bXc4YnREZUJoRjJPSFZTUVpYNWVUVnlIaGphV1MyVzlzSkpWQ3h2WGlTSjFmQ01QUFZFYkdQaFJEYVc0dFZDOWNhMGZKRVV4UWpYTnU4clNTQUQ3NEdMM05CMUFYQQ?oc=5",
-          "published_at": "2026-12-09T04:22:00+00:00",
-          "matching_terms": [
-            "division",
-            "south"
-          ],
-          "causation_verified": false
         }
       ],
       "status": "matched"
     }
   ],
-  "news_updated_at": "2026-12-09T21:50:16.279916+00:00",
+  "news_updated_at": "2026-12-10T10:00:14.843834+00:00",
   "news_note": "Public RSS headlines, time-window and keyword matches only; NOT proof of causation and NOT a trading signal.",
   "watchlist": {
     "aachc-ufc-bantamw-2026-12-31-champ-petyan": {
       "title": "UFC Bantamweight Champion on Dec 31, 2026",
-      "last_valid": "2026-12-09T21:49:44.360497+00:00"
+      "last_valid": "2026-12-10T09:59:43.886972+00:00"
     },
     "tec-nfl-afcnorth-2027-01-10-w-cle": {
       "title": "AFC North Division Winner",
-      "last_valid": "2026-12-09T21:49:44.360497+00:00"
+      "last_valid": "2026-12-10T09:59:43.886972+00:00"
     },
     "tec-nfl-afcsouth-2027-01-10-w-jax": {
       "title": "AFC South Division Winner",
-      "last_valid": "2026-12-09T21:49:44.360497+00:00"
+      "last_valid": "2026-12-10T09:59:43.886972+00:00"
     },
     "tec-nfl-afcnorth-2027-01-10-w-cin": {
       "title": "AFC North Division Winner",
-      "last_valid": "2026-12-09T21:49:44.360497+00:00"
+      "last_valid": "2026-12-10T09:59:43.886972+00:00"
     },
     "tec-nfl-nfcwest-2027-01-10-w-sf": {
       "title": "NFC West Division Winner",
-      "last_valid": "2026-12-09T21:49:44.360497+00:00"
+      "last_valid": "2026-12-10T09:59:43.886972+00:00"
     },
     "tec-nfl-nfcnorth-2027-01-10-w-min": {
       "title": "NFC North Division Winner",
-      "last_valid": "2026-12-09T21:49:44.360497+00:00"
+      "last_valid": "2026-12-10T09:59:43.886972+00:00"
     },
     "aachc-ufc-lightw-2026-12-31-champ-islmak": {
       "title": "UFC Lightweight Champion on Dec 31, 2026",
-      "last_valid": "2026-12-09T21:49:44.360497+00:00"
+      "last_valid": "2026-12-10T09:59:43.886972+00:00"
     },
     "tec-nfl-nfcchamp-2027-01-31-w-lar": {
       "title": "NFC Champion",
-      "last_valid": "2026-12-09T21:49:44.360497+00:00"
+      "last_valid": "2026-12-10T09:59:43.886972+00:00"
     }
   },
   "momentum_lookback_minutes": [
@@ -4884,7 +4869,7 @@
   "fee_verified_at": "2026-10-28",
   "account_link": {
     "status": "connected_read_only",
-    "checked_at": "2026-12-09T21:50:17.336232+00:00",
+    "checked_at": "2026-12-10T10:00:16.134408+00:00",
     "live_trading_enabled": false
   }
 }
