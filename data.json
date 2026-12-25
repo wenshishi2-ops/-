@@ -4,7 +4,7 @@
   "strategy": "COST_ADJUSTED_MOMENTUM",
   "cash": 3000.0,
   "equity": 3000.0,
-  "last_scan": "2026-12-25T17:24:34.982643+00:00",
+  "last_scan": "2026-12-25T22:00:01.088090+00:00",
   "markets": [
     {
       "slug": "tec-nfl-afcnorth-2027-01-10-w-cle",
@@ -15,14 +15,14 @@
     {
       "slug": "tec-nfl-afcnorth-2027-01-10-w-cin",
       "title": "AFC North Division Winner",
-      "bid": 0.75,
-      "ask": 0.76
+      "bid": 0.76,
+      "ask": 0.77
     },
     {
       "slug": "tec-nfl-nfcnorth-2027-01-10-w-min",
       "title": "NFC North Division Winner",
-      "bid": 0.14,
-      "ask": 0.15
+      "bid": 0.11,
+      "ask": 0.12
     },
     {
       "slug": "tec-nfl-nfcchamp-2027-01-31-w-lar",
@@ -34,7 +34,7 @@
       "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi",
       "title": "Pro Football MVP",
       "bid": 0.02,
-      "ask": 0.03
+      "ask": 0.04
     },
     {
       "slug": "tec-nfl-champ-2027-02-14-w-denbro",
@@ -45,14 +45,14 @@
     {
       "slug": "tec-nfl-afcchamp-2027-01-31-w-cinben",
       "title": "AFC Champion",
-      "bid": 0.09,
+      "bid": 0.08,
       "ask": 0.1
     },
     {
       "slug": "tec-nfl-oroy-2027-02-11-w-fermen",
       "title": "Pro Football Offensive Rookie of the Year",
-      "bid": 0.25,
-      "ask": 0.26
+      "bid": 0.27,
+      "ask": 0.28
     }
   ],
   "trades": [],
@@ -62,19 +62,19 @@
     "eligible_markets": 30,
     "market_samples": [
       {
-        "slug": "aachc-ufc-lightw-2026-12-31-champ-ilitop",
+        "slug": "aachc-ufc-lightw-2026-12-31-champ-jusgae",
         "closed": false,
         "endDate": "2027-01-15T04:00:00Z",
         "rejected": null
       },
       {
-        "slug": "aachc-ufc-lightheavyw-2026-12-31-champ-jirpro",
+        "slug": "aachc-ufc-welterw-2026-12-31-champ-leoedw",
         "closed": false,
         "endDate": "2027-01-15T04:00:00Z",
         "rejected": null
       },
       {
-        "slug": "aachc-ufc-heavyw-2026-12-31-champ-cirgan",
+        "slug": "aachc-ufc-welterw-2026-12-31-champ-belmuh",
         "closed": false,
         "endDate": "2027-01-15T04:00:00Z",
         "rejected": null
@@ -87,18 +87,18 @@
       "past_end": 0,
       "higher_fee_category": 0
     },
-    "watched_markets": 12,
+    "watched_markets": 9,
     "slugs_checked": 12,
     "valid_quotes": 8,
     "sample_errors": [
-      "aachc-ufc-lightw-2026-12-31-champ-ilitop: no valid two-sided BBO",
-      "aachc-ufc-lightheavyw-2026-12-31-champ-jirpro: no valid two-sided BBO",
-      "aachc-ufc-heavyw-2026-12-31-champ-cirgan: no valid two-sided BBO",
-      "aachc-ufc-lightw-2026-12-31-champ-chaoli: no valid two-sided BBO"
+      "aachc-ufc-lightw-2026-12-31-champ-jusgae: no valid two-sided BBO",
+      "aachc-ufc-welterw-2026-12-31-champ-leoedw: no valid two-sided BBO",
+      "aachc-ufc-welterw-2026-12-31-champ-belmuh: no valid two-sided BBO",
+      "aachc-ufc-middlew-2026-12-31-champ-caibor: no valid two-sided BBO"
     ],
     "rate_limited": false
   },
-  "quotes_as_of": "2026-12-25T17:24:34.982643+00:00",
+  "quotes_as_of": "2026-12-25T22:00:01.088090+00:00",
   "peak_equity": 3000.0,
   "initial_capital": 3000.0,
   "virtual_deposits": 2000.0,
@@ -4684,13 +4684,13 @@
       {
         "mid": 0.095,
         "time": "2026-12-25T17:25:06.423390+00:00"
+      },
+      {
+        "mid": 0.09,
+        "time": "2026-12-25T22:00:32.426441+00:00"
       }
     ],
     "tec-nfl-nfcchamp-2027-01-31-w-lar": [
-      {
-        "mid": 0.055,
-        "time": "2026-12-13T01:59:04.385713+00:00"
-      },
       {
         "mid": 0.055,
         "time": "2026-12-13T15:31:13.773619+00:00"
@@ -4878,13 +4878,13 @@
       {
         "mid": 0.02,
         "time": "2026-12-25T17:25:06.423390+00:00"
+      },
+      {
+        "mid": 0.02,
+        "time": "2026-12-25T22:00:32.426441+00:00"
       }
     ],
     "tec-nfl-nfcnorth-2027-01-10-w-min": [
-      {
-        "mid": 0.345,
-        "time": "2026-12-13T01:59:04.385713+00:00"
-      },
       {
         "mid": 0.335,
         "time": "2026-12-13T15:31:13.773619+00:00"
@@ -5072,13 +5072,13 @@
       {
         "mid": 0.14500000000000002,
         "time": "2026-12-25T17:25:06.423390+00:00"
+      },
+      {
+        "mid": 0.11499999999999999,
+        "time": "2026-12-25T22:00:32.426441+00:00"
       }
     ],
     "tec-nfl-afcnorth-2027-01-10-w-cle": [
-      {
-        "mid": 0.11499999999999999,
-        "time": "2026-12-13T01:59:04.385713+00:00"
-      },
       {
         "mid": 0.12,
         "time": "2026-12-13T15:31:13.773619+00:00"
@@ -5266,13 +5266,13 @@
       {
         "mid": 0.125,
         "time": "2026-12-25T17:25:06.423390+00:00"
+      },
+      {
+        "mid": 0.125,
+        "time": "2026-12-25T22:00:32.426441+00:00"
       }
     ],
     "tec-nfl-afcnorth-2027-01-10-w-cin": [
-      {
-        "mid": 0.615,
-        "time": "2026-12-13T01:59:04.385713+00:00"
-      },
       {
         "mid": 0.615,
         "time": "2026-12-13T15:31:13.773619+00:00"
@@ -5460,6 +5460,10 @@
       {
         "mid": 0.755,
         "time": "2026-12-25T17:25:06.423390+00:00"
+      },
+      {
+        "mid": 0.765,
+        "time": "2026-12-25T22:00:32.426441+00:00"
       }
     ],
     "tec-nfl-mvp-2027-02-11-w-jaxsmi": [
@@ -5646,6 +5650,10 @@
       {
         "mid": 0.025,
         "time": "2026-12-25T17:25:06.423390+00:00"
+      },
+      {
+        "mid": 0.03,
+        "time": "2026-12-25T22:00:32.426441+00:00"
       }
     ],
     "tec-nfl-champ-2027-02-14-w-denbro": [
@@ -5812,6 +5820,10 @@
       {
         "mid": 0.055,
         "time": "2026-12-25T17:25:06.423390+00:00"
+      },
+      {
+        "mid": 0.055,
+        "time": "2026-12-25T22:00:32.426441+00:00"
       }
     ],
     "tec-nfl-oroy-2027-02-11-w-fermen": [
@@ -5866,12 +5878,16 @@
       {
         "mid": 0.255,
         "time": "2026-12-25T17:25:06.423390+00:00"
+      },
+      {
+        "mid": 0.275,
+        "time": "2026-12-25T22:00:32.426441+00:00"
       }
     ]
   },
   "max_drawdown_pct": 0.0,
   "paper_status": "ACTIVE",
-  "paper_updated_at": "2026-12-25T17:25:06.423390+00:00",
+  "paper_updated_at": "2026-12-25T22:00:32.426441+00:00",
   "pricing_note": "Taker fee theta=0.0695 per official schedule (verified 2026-10-28); 0.5% adverse slippage per side is an assumption. No depth, latency, news attribution or settlement. Stale marks are not executable.",
   "fee_model": "POLYMARKET_US_TAKER_P_TIMES_ONE_MINUS_P",
   "fee_theta": 0.0695,
@@ -6382,23 +6398,12 @@
       "query": "north afc division",
       "articles": [
         {
-          "headline": "AFC North Week 15 Recap: No winners this week - Yahoo Sports",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUklyM2lHYTIzYXc5V09pbktzcmk1UV9ONElVRFl2VHpIbEl3c244cXMyQ0g2MUdTWGp6ekswLVNvcThCNnRFRm1yNDI5eTlHUVA4VTdvUnp2a2UzNjdFSUxMY0N4VDlsNUpJZTA3TGRmTHYyUlZnc2JaVDdXTGZ2amd3?oc=5",
-          "published_at": "2026-12-24T23:56:36+00:00",
+          "headline": "2027 NFC North Division Mock Draft: Making picks ahead of Week 16 - AOL.com",
+          "source": "AOL.com",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LbFBLcFlFY3hrWWFDYVllelBEQlNsNFdYQjVuQkdCd19fNjdzbkJsN3RQbkxzcUk3dGtkaEx3YU1SbEpyYmQzZXlpeURLNnFjRWFPcFdxM1QtYUtuanpGbzBxMlVvcnY1aDhUVmJ0NXdHclRNNk5pblFUN3Y?oc=5",
+          "published_at": "2026-12-25T19:02:26+00:00",
           "matching_terms": [
-            "afc",
-            "north"
-          ],
-          "causation_verified": false
-        },
-        {
-          "headline": "Bengals need win at Colts to protect slim AFC North lead - CBS Sports",
-          "source": "CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY0dXdGw2elFZTWZWTUNVdERRYlpTTWZuWUJiSFJlVzJvQjVOQ2VDWTkxMFlTTXlmM2UtMnp3QnB0YVZaLTd3ZDVyUTBnQlNQX1FlUXpEU2dROGlUelJTNDF6T05xaE9uS2VXQjhyTU9Ld25xamhDcnRfdlpkcXBPUHFScmo0NlJjODZNMVRXSUt6WmNIWThN?oc=5",
-          "published_at": "2026-12-24T19:07:00+00:00",
-          "matching_terms": [
-            "afc",
+            "division",
             "north"
           ],
           "causation_verified": false
@@ -6411,10 +6416,22 @@
       "query": "nfc north division",
       "articles": [
         {
-          "headline": "NFC North Week 16 Preview: Vikings need more than a win over Washington - The Viking Age",
-          "source": "The Viking Age",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaSkUyUkREVDcxdHdtNTFzWTk5dnNGVnJwUWsxN3RjWk1wcy0waUhEZ1NaVmNpbWE2SDZKTXpRZ3lPY3NBYzZVU2xyRWdHZDU3dkYxLTM3WEFNLTBhVkNGR2NmMkVlTm1OX0NTM3p5NWNjUW1JX3BJ?oc=5",
-          "published_at": "2026-12-25T12:00:03+00:00",
+          "headline": "2027 NFC North Division Mock Draft: Making picks ahead of Week 16 - Fresno Bee",
+          "source": "Fresno Bee",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wM3JTU0pmTkNJSUc4TTdhTGRiWFE5YlljdGdLbDVvT0NvSFpvZzVZNmRQWGlGbFBNQkRGdjZNYWYxRzFHUjhBRllCZnM4OHJHMUdRaXlUZUN2N2IybjIwYW4yd24?oc=5",
+          "published_at": "2026-12-25T19:02:00+00:00",
+          "matching_terms": [
+            "division",
+            "nfc",
+            "north"
+          ],
+          "causation_verified": false
+        },
+        {
+          "headline": "Bears remain in control of the NFC North with Christmas Day win over Packers - NBC Sports",
+          "source": "NBC Sports",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcl9HbzBRSUtxeGJOLWp6ZktpSkpzdEE4SEVRRGNWRGlmN0VieGxOdlo4NEJKRElVd0NDaWZiTkNxWEFldnA5SXZfeWY1X2hSSHY2akhpT3A1dUY5aUtUOWRoWHUyMmwwb2pqa2FhUVhDc1U3eFc1d1E0anY2NjFZVDNkd2ZBVGtwaXZ0ZkdYTC1wa0tyYXlwWGNydkJITEU3UUl6NVFNV21MRmE1bzJTb1gzV21iMWFnQ3VJaHhldThUODFhSUFPdF84dGNXc1lDa1BRWA?oc=5",
+          "published_at": "2026-12-25T21:11:17+00:00",
           "matching_terms": [
             "nfc",
             "north"
@@ -6422,21 +6439,10 @@
           "causation_verified": false
         },
         {
-          "headline": "Lions rooting guide, Week 16: Win and they're in, but what about the NFC North title? - SideLion Report",
-          "source": "SideLion Report",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUFN0T1JlVXhiaExfTjh5d2JFbjQ0ZktFS1MtdFE4OV8wMGxvVklhSk1Id2M3SmJXZk5MWExTckx3RkdLQ0d5TWxfNl9kLVluOXpkRGZ1eGZMaUNzcHpxdjY2MHExb3ZjUk9GbVRyM2F6b3Z0YWVsM3pqZ3dZV2dBT1dZXzROMVVqR080ZldmcGJ3Y0k2ZGdLcmllV0RlVmFVYWpnbmhNdkFSeUxQR0RDUXhNckV3UExiREhuMFl3?oc=5",
-          "published_at": "2026-12-25T13:00:01+00:00",
-          "matching_terms": [
-            "nfc",
-            "north"
-          ],
-          "causation_verified": false
-        },
-        {
-          "headline": "Bears vs. Packers prediction: NFC North rivals battle on Christmas with playoff implications - CBS Sports",
-          "source": "CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMHZNRGtlZjdDRGs0MmN1NHVLQ2JnZ1VINGlwTUEzaDBreXY2cEg3NU0yYmNId0lkQlAyOUMwR2hjcDhDaWtVQ3QtT2l6V090TEsxY2FLak1maTJmX3ZFdElzZ1NXbXFiUTcwZkt6RGJIb25JX1hsaFpKb1ZiRVFKOW9FYnEycmdlTTVWbW53Tl9oeG9SeGc?oc=5",
-          "published_at": "2026-12-25T12:59:00+00:00",
+          "headline": "How Bears-Packers impacts Lions' playoff chances, NFC North odds - Lions Wire",
+          "source": "Lions Wire",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcmdncVFFWXFJdURYZnppaTVZMU02akRaN2RpaHk5d3ZqQjBzQ0l6RndtZ2tEaWZOUVJLYURzZ2tBNlNSQjB4OWZKQmp5TU0zNE9McFREV0RtZFNRMTdXUGJpM2ZXcllyX29qODJ1eE5fNUdQZGcwRkJqOEwtb1NaUE5CNHppSjJlZFcwaVNPQ2RUVlJqT2M5NjNzM1o4SEhRNjlWemdsUmloUjZMNnRtTG9LQi1mYW9MclFwVmZ6RGVSd3EwN3NF?oc=5",
+          "published_at": "2026-12-25T14:15:00+00:00",
           "matching_terms": [
             "nfc",
             "north"
@@ -6448,69 +6454,45 @@
     },
     {
       "slug": "tec-nfl-nfcchamp-2027-01-31-w-lar",
-      "query": "champion nfc",
-      "articles": [
-        {
-          "headline": "Will Howard Makes First Start as Steelers Host NFC South Champion Panthers - BVM Sports",
-          "source": "BVM Sports",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUXRpMjhiUXhlblRZQVIxRWJWSE9NdUViUVgwek9RVEJuMV9nb1pRNVJPZnpvTmpYOWdrWDR6cVdjVExEb0hPbkx0MFJWUUpTMnBpX1VlRGxPV0tyRkR5d25mcGVFOEVydHUzLTBKWXNUOS1FLVdZUFRMUkY4dzg0UGhwOVR2SmhmdW1ZRUVHdE5aUWJiTnh6M08wcGVsRkxINTZKSVNtZEQ4clJ4?oc=5",
-          "published_at": "2026-12-24T20:56:38+00:00",
-          "matching_terms": [
-            "champion",
-            "nfc"
-          ],
-          "causation_verified": false
-        }
-      ],
-      "status": "matched"
+      "query": "nfc champion",
+      "articles": [],
+      "status": "no_matching_recent_articles"
     }
   ],
-  "news_updated_at": "2026-12-25T17:25:06.523576+00:00",
+  "news_updated_at": "2026-12-25T22:00:32.536519+00:00",
   "news_note": "Public RSS headlines, time-window and keyword matches only; NOT proof of causation and NOT a trading signal.",
   "watchlist": {
     "tec-nfl-afcnorth-2027-01-10-w-cle": {
       "title": "AFC North Division Winner",
-      "last_valid": "2026-12-25T17:24:34.982643+00:00"
+      "last_valid": "2026-12-25T22:00:01.088090+00:00"
     },
     "tec-nfl-afcnorth-2027-01-10-w-cin": {
       "title": "AFC North Division Winner",
-      "last_valid": "2026-12-25T17:24:34.982643+00:00"
+      "last_valid": "2026-12-25T22:00:01.088090+00:00"
     },
     "tec-nfl-nfcnorth-2027-01-10-w-min": {
       "title": "NFC North Division Winner",
-      "last_valid": "2026-12-25T17:24:34.982643+00:00"
+      "last_valid": "2026-12-25T22:00:01.088090+00:00"
     },
     "tec-nfl-nfcchamp-2027-01-31-w-lar": {
       "title": "NFC Champion",
-      "last_valid": "2026-12-25T17:24:34.982643+00:00"
+      "last_valid": "2026-12-25T22:00:01.088090+00:00"
     },
     "tec-nfl-mvp-2027-02-11-w-jaxsmi": {
       "title": "Pro Football MVP",
-      "last_valid": "2026-12-25T17:24:34.982643+00:00"
+      "last_valid": "2026-12-25T22:00:01.088090+00:00"
     },
     "tec-nfl-champ-2027-02-14-w-denbro": {
       "title": "Pro Football Champion 2027",
-      "last_valid": "2026-12-25T17:24:34.982643+00:00"
+      "last_valid": "2026-12-25T22:00:01.088090+00:00"
     },
     "tec-nfl-afcchamp-2027-01-31-w-cinben": {
       "title": "AFC Champion",
-      "last_valid": "2026-12-25T17:24:34.982643+00:00"
+      "last_valid": "2026-12-25T22:00:01.088090+00:00"
     },
     "tec-nfl-oroy-2027-02-11-w-fermen": {
       "title": "Pro Football Offensive Rookie of the Year",
-      "last_valid": "2026-12-25T17:24:34.982643+00:00"
-    },
-    "tec-nfl-nfcchamp-2027-01-31-w-sf": {
-      "title": "NFC Champion",
-      "last_valid": "2026-12-24T19:21:22.827139+00:00"
-    },
-    "tec-nfl-nfcchamp-2027-01-31-w-sea": {
-      "title": "NFC Champion",
-      "last_valid": "2026-12-24T19:21:22.827139+00:00"
-    },
-    "tec-nfl-nfcchamp-2027-01-31-w-nyg": {
-      "title": "NFC Champion",
-      "last_valid": "2026-12-24T19:21:22.827139+00:00"
+      "last_valid": "2026-12-25T22:00:01.088090+00:00"
     },
     "tec-nfl-dpoy-2027-02-11-w-wiland": {
       "title": "Pro Football Defensive Player of the Year",
@@ -6525,7 +6507,7 @@
   "fee_verified_at": "2026-10-28",
   "account_link": {
     "status": "connected_read_only",
-    "checked_at": "2026-12-25T17:25:07.678533+00:00",
+    "checked_at": "2026-12-25T22:00:33.549828+00:00",
     "live_trading_enabled": false
   }
 }
