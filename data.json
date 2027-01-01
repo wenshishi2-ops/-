@@ -4,25 +4,25 @@
   "strategy": "COST_ADJUSTED_MOMENTUM",
   "cash": 3000.0,
   "equity": 3000.0,
-  "last_scan": "2026-12-31T21:52:25.308116+00:00",
+  "last_scan": "2027-01-01T02:14:37.784464+00:00",
   "markets": [
     {
       "slug": "tec-nfl-afcnorth-2027-01-10-w-cle",
       "title": "AFC North Division Winner",
       "bid": 0.03,
-      "ask": 0.04
+      "ask": 0.06
     },
     {
       "slug": "tec-nfl-afcnorth-2027-01-10-w-cin",
       "title": "AFC North Division Winner",
-      "bid": 0.95,
-      "ask": 0.96
+      "bid": 0.91,
+      "ask": 0.95
     },
     {
       "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi",
       "title": "Pro Football MVP",
-      "bid": 0.12,
-      "ask": 0.13
+      "bid": 0.14,
+      "ask": 0.15
     },
     {
       "slug": "tec-nfl-champ-2027-02-14-w-denbro",
@@ -34,7 +34,7 @@
       "slug": "tec-nfl-afcchamp-2027-01-31-w-cinben",
       "title": "AFC Champion",
       "bid": 0.1,
-      "ask": 0.11
+      "ask": 0.12
     },
     {
       "slug": "tec-nfl-oroy-2027-02-11-w-fermen",
@@ -45,8 +45,8 @@
     {
       "slug": "tec-nfl-dpoy-2027-02-11-w-tjwatt",
       "title": "Pro Football Defensive Player of the Year",
-      "bid": 0.07,
-      "ask": 0.08
+      "bid": 0.08,
+      "ask": 0.09
     },
     {
       "slug": "tec-nfl-nfcchamp-2027-01-31-w-sea",
@@ -55,55 +55,69 @@
       "ask": 0.14
     },
     {
-      "slug": "tec-nfl-dpoy-2027-02-11-w-wiland",
-      "title": "Pro Football Defensive Player of the Year",
+      "slug": "tec-nfl-afcwest-2027-01-10-w-den",
+      "title": "AFC West Division Winner",
+      "bid": 0.84,
+      "ask": 0.86
+    },
+    {
+      "slug": "tec-nfl-afcnorth-2027-01-10-w-pit",
+      "title": "AFC North Division Winner",
       "bid": 0.01,
-      "ask": 0.02
+      "ask": 0.04
+    },
+    {
+      "slug": "tec-nfl-nfcnorth-2027-01-10-w-chi",
+      "title": "NFC North Division Winner",
+      "bid": 0.68,
+      "ask": 0.69
+    },
+    {
+      "slug": "tec-nfl-nfcnorth-2027-01-10-w-det",
+      "title": "NFC North Division Winner",
+      "bid": 0.31,
+      "ask": 0.32
     }
   ],
   "trades": [],
   "scan_status": "ok",
   "diagnostics": {
     "returned_markets": 30,
-    "eligible_markets": 30,
+    "eligible_markets": 12,
     "market_samples": [
       {
-        "slug": "tec-nfl-dpoy-2027-02-11-w-wiland",
+        "slug": "aachc-ufc-featherw-2026-12-31-champ-alevol",
         "closed": false,
-        "endDate": "2027-02-26T04:00:00Z",
-        "rejected": null
+        "endDate": "2027-01-15T04:00:00Z",
+        "rejected": "historical_slug"
       },
       {
-        "slug": "tec-nfl-dpoy-2027-02-11-w-trehen",
+        "slug": "aachc-ufc-featherw-2026-12-31-champ-jeasil",
         "closed": false,
-        "endDate": "2027-02-26T04:00:00Z",
-        "rejected": null
+        "endDate": "2027-01-15T04:00:00Z",
+        "rejected": "historical_slug"
       },
       {
-        "slug": "tec-nfl-dpoy-2027-02-11-w-tremcd",
+        "slug": "aachc-ufc-featherw-2026-12-31-champ-arnall",
         "closed": false,
-        "endDate": "2027-02-26T04:00:00Z",
-        "rejected": null
+        "endDate": "2027-01-15T04:00:00Z",
+        "rejected": "historical_slug"
       }
     ],
     "rejected_reasons": {
       "missing_slug": 0,
-      "historical_slug": 0,
+      "historical_slug": 18,
       "closed_flag": 0,
       "past_end": 0,
       "higher_fee_category": 0
     },
-    "watched_markets": 14,
+    "watched_markets": 15,
     "slugs_checked": 12,
-    "valid_quotes": 9,
-    "sample_errors": [
-      "tec-nfl-dpoy-2027-02-11-w-trehen: no valid two-sided BBO",
-      "tec-nfl-dpoy-2027-02-11-w-tremcd: no valid two-sided BBO",
-      "tec-nfl-dpoy-2027-02-11-w-trawal: no valid two-sided BBO"
-    ],
+    "valid_quotes": 12,
+    "sample_errors": [],
     "rate_limited": false
   },
-  "quotes_as_of": "2026-12-31T21:52:25.308116+00:00",
+  "quotes_as_of": "2027-01-01T02:14:37.784464+00:00",
   "peak_equity": 3000.0,
   "initial_capital": 3000.0,
   "virtual_deposits": 2000.0,
@@ -2747,108 +2761,6 @@
         "time": "2026-12-02T14:36:03.672185+00:00"
       }
     ],
-    "tec-nfl-nfcnorth-2027-01-10-w-det": [
-      {
-        "mid": 0.295,
-        "time": "2026-11-07T07:50:20.068595+00:00"
-      },
-      {
-        "mid": 0.28500000000000003,
-        "time": "2026-11-14T19:32:00.587604+00:00"
-      },
-      {
-        "mid": 0.265,
-        "time": "2026-11-20T18:11:05.736311+00:00"
-      },
-      {
-        "mid": 0.265,
-        "time": "2026-11-22T15:13:48.578055+00:00"
-      },
-      {
-        "mid": 0.325,
-        "time": "2026-11-25T00:38:00.527050+00:00"
-      },
-      {
-        "mid": 0.325,
-        "time": "2026-11-25T09:04:46.493302+00:00"
-      },
-      {
-        "mid": 0.325,
-        "time": "2026-11-25T19:08:41.283926+00:00"
-      },
-      {
-        "mid": 0.325,
-        "time": "2026-11-26T02:09:20.588234+00:00"
-      },
-      {
-        "mid": 0.325,
-        "time": "2026-11-26T10:46:57.305479+00:00"
-      },
-      {
-        "mid": 0.375,
-        "time": "2026-11-26T19:51:11.313847+00:00"
-      },
-      {
-        "mid": 0.165,
-        "time": "2026-11-27T02:26:28.913322+00:00"
-      },
-      {
-        "mid": 0.185,
-        "time": "2026-11-27T11:05:30.141875+00:00"
-      },
-      {
-        "mid": 0.175,
-        "time": "2026-11-27T19:54:16.656559+00:00"
-      },
-      {
-        "mid": 0.195,
-        "time": "2026-11-28T02:16:26.908571+00:00"
-      },
-      {
-        "mid": 0.215,
-        "time": "2026-11-28T10:29:57.206847+00:00"
-      },
-      {
-        "mid": 0.215,
-        "time": "2026-11-28T18:22:05.410018+00:00"
-      },
-      {
-        "mid": 0.245,
-        "time": "2026-11-28T23:46:50.941672+00:00"
-      },
-      {
-        "mid": 0.245,
-        "time": "2026-11-29T03:57:31.416113+00:00"
-      },
-      {
-        "mid": 0.245,
-        "time": "2026-11-29T12:52:08.478676+00:00"
-      },
-      {
-        "mid": 0.245,
-        "time": "2026-11-29T20:59:33.311291+00:00"
-      },
-      {
-        "mid": 0.20500000000000002,
-        "time": "2026-11-30T02:28:11.123505+00:00"
-      },
-      {
-        "mid": 0.225,
-        "time": "2026-11-30T12:00:37.065922+00:00"
-      },
-      {
-        "mid": 0.225,
-        "time": "2026-12-01T01:21:04.360080+00:00"
-      },
-      {
-        "mid": 0.225,
-        "time": "2026-12-01T17:30:33.523584+00:00"
-      },
-      {
-        "mid": 0.225,
-        "time": "2026-12-02T14:36:03.672185+00:00"
-      }
-    ],
     "aachc-ufc-middlew-2026-12-31-champ-israde": [
       {
         "mid": 0.015,
@@ -3328,200 +3240,6 @@
       },
       {
         "mid": 0.015,
-        "time": "2026-12-02T14:36:03.672185+00:00"
-      }
-    ],
-    "tec-nfl-nfcnorth-2027-01-10-w-chi": [
-      {
-        "mid": 0.335,
-        "time": "2026-11-16T07:54:07.806668+00:00"
-      },
-      {
-        "mid": 0.305,
-        "time": "2026-11-16T17:31:30.696695+00:00"
-      },
-      {
-        "mid": 0.305,
-        "time": "2026-11-17T00:59:53.208979+00:00"
-      },
-      {
-        "mid": 0.295,
-        "time": "2026-11-17T08:51:10.735082+00:00"
-      },
-      {
-        "mid": 0.295,
-        "time": "2026-11-17T17:56:15.004882+00:00"
-      },
-      {
-        "mid": 0.305,
-        "time": "2026-11-18T00:11:33.878840+00:00"
-      },
-      {
-        "mid": 0.315,
-        "time": "2026-11-18T07:19:19.503301+00:00"
-      },
-      {
-        "mid": 0.315,
-        "time": "2026-11-18T16:32:01.331043+00:00"
-      },
-      {
-        "mid": 0.315,
-        "time": "2026-11-18T23:02:29.803027+00:00"
-      },
-      {
-        "mid": 0.315,
-        "time": "2026-11-19T04:04:24.233509+00:00"
-      },
-      {
-        "mid": 0.345,
-        "time": "2026-11-19T21:00:57.592591+00:00"
-      },
-      {
-        "mid": 0.345,
-        "time": "2026-11-20T02:06:21.575078+00:00"
-      },
-      {
-        "mid": 0.325,
-        "time": "2026-11-20T09:56:51.087129+00:00"
-      },
-      {
-        "mid": 0.325,
-        "time": "2026-11-20T18:11:05.736311+00:00"
-      },
-      {
-        "mid": 0.305,
-        "time": "2026-11-20T23:58:45.579241+00:00"
-      },
-      {
-        "mid": 0.305,
-        "time": "2026-11-21T05:29:51.619692+00:00"
-      },
-      {
-        "mid": 0.305,
-        "time": "2026-11-21T13:39:19.158003+00:00"
-      },
-      {
-        "mid": 0.305,
-        "time": "2026-11-21T20:14:26.441997+00:00"
-      },
-      {
-        "mid": 0.305,
-        "time": "2026-11-22T00:20:38.674968+00:00"
-      },
-      {
-        "mid": 0.305,
-        "time": "2026-11-22T07:05:39.983448+00:00"
-      },
-      {
-        "mid": 0.315,
-        "time": "2026-11-22T15:13:48.578055+00:00"
-      },
-      {
-        "mid": 0.325,
-        "time": "2026-11-22T21:03:49.276173+00:00"
-      },
-      {
-        "mid": 0.335,
-        "time": "2026-11-23T01:32:35.413109+00:00"
-      },
-      {
-        "mid": 0.365,
-        "time": "2026-11-23T09:41:03.189725+00:00"
-      },
-      {
-        "mid": 0.365,
-        "time": "2026-11-23T21:40:23.277507+00:00"
-      },
-      {
-        "mid": 0.36,
-        "time": "2026-11-24T05:30:18.462197+00:00"
-      },
-      {
-        "mid": 0.355,
-        "time": "2026-11-24T16:10:30.712984+00:00"
-      },
-      {
-        "mid": 0.345,
-        "time": "2026-11-25T00:38:00.527050+00:00"
-      },
-      {
-        "mid": 0.345,
-        "time": "2026-11-25T09:04:46.493302+00:00"
-      },
-      {
-        "mid": 0.345,
-        "time": "2026-11-25T19:08:41.283926+00:00"
-      },
-      {
-        "mid": 0.335,
-        "time": "2026-11-26T02:09:20.588234+00:00"
-      },
-      {
-        "mid": 0.355,
-        "time": "2026-11-26T10:46:57.305479+00:00"
-      },
-      {
-        "mid": 0.275,
-        "time": "2026-11-26T19:51:11.313847+00:00"
-      },
-      {
-        "mid": 0.495,
-        "time": "2026-11-27T02:26:28.913322+00:00"
-      },
-      {
-        "mid": 0.495,
-        "time": "2026-11-27T11:05:30.141875+00:00"
-      },
-      {
-        "mid": 0.495,
-        "time": "2026-11-27T19:54:16.656559+00:00"
-      },
-      {
-        "mid": 0.415,
-        "time": "2026-11-28T02:16:26.908571+00:00"
-      },
-      {
-        "mid": 0.445,
-        "time": "2026-11-28T10:29:57.206847+00:00"
-      },
-      {
-        "mid": 0.455,
-        "time": "2026-11-28T18:22:05.410018+00:00"
-      },
-      {
-        "mid": 0.445,
-        "time": "2026-11-28T23:46:50.941672+00:00"
-      },
-      {
-        "mid": 0.445,
-        "time": "2026-11-29T03:57:31.416113+00:00"
-      },
-      {
-        "mid": 0.445,
-        "time": "2026-11-29T12:52:08.478676+00:00"
-      },
-      {
-        "mid": 0.455,
-        "time": "2026-11-29T20:59:33.311291+00:00"
-      },
-      {
-        "mid": 0.425,
-        "time": "2026-11-30T02:28:11.123505+00:00"
-      },
-      {
-        "mid": 0.425,
-        "time": "2026-11-30T12:00:37.065922+00:00"
-      },
-      {
-        "mid": 0.455,
-        "time": "2026-12-01T01:21:04.360080+00:00"
-      },
-      {
-        "mid": 0.435,
-        "time": "2026-12-01T17:30:33.523584+00:00"
-      },
-      {
-        "mid": 0.445,
         "time": "2026-12-02T14:36:03.672185+00:00"
       }
     ],
@@ -5043,6 +4761,306 @@
         "time": "2026-12-31T21:52:57.461462+00:00"
       }
     ],
+    "tec-nfl-nfcnorth-2027-01-10-w-det": [
+      {
+        "mid": 0.295,
+        "time": "2026-11-07T07:50:20.068595+00:00"
+      },
+      {
+        "mid": 0.28500000000000003,
+        "time": "2026-11-14T19:32:00.587604+00:00"
+      },
+      {
+        "mid": 0.265,
+        "time": "2026-11-20T18:11:05.736311+00:00"
+      },
+      {
+        "mid": 0.265,
+        "time": "2026-11-22T15:13:48.578055+00:00"
+      },
+      {
+        "mid": 0.325,
+        "time": "2026-11-25T00:38:00.527050+00:00"
+      },
+      {
+        "mid": 0.325,
+        "time": "2026-11-25T09:04:46.493302+00:00"
+      },
+      {
+        "mid": 0.325,
+        "time": "2026-11-25T19:08:41.283926+00:00"
+      },
+      {
+        "mid": 0.325,
+        "time": "2026-11-26T02:09:20.588234+00:00"
+      },
+      {
+        "mid": 0.325,
+        "time": "2026-11-26T10:46:57.305479+00:00"
+      },
+      {
+        "mid": 0.375,
+        "time": "2026-11-26T19:51:11.313847+00:00"
+      },
+      {
+        "mid": 0.165,
+        "time": "2026-11-27T02:26:28.913322+00:00"
+      },
+      {
+        "mid": 0.185,
+        "time": "2026-11-27T11:05:30.141875+00:00"
+      },
+      {
+        "mid": 0.175,
+        "time": "2026-11-27T19:54:16.656559+00:00"
+      },
+      {
+        "mid": 0.195,
+        "time": "2026-11-28T02:16:26.908571+00:00"
+      },
+      {
+        "mid": 0.215,
+        "time": "2026-11-28T10:29:57.206847+00:00"
+      },
+      {
+        "mid": 0.215,
+        "time": "2026-11-28T18:22:05.410018+00:00"
+      },
+      {
+        "mid": 0.245,
+        "time": "2026-11-28T23:46:50.941672+00:00"
+      },
+      {
+        "mid": 0.245,
+        "time": "2026-11-29T03:57:31.416113+00:00"
+      },
+      {
+        "mid": 0.245,
+        "time": "2026-11-29T12:52:08.478676+00:00"
+      },
+      {
+        "mid": 0.245,
+        "time": "2026-11-29T20:59:33.311291+00:00"
+      },
+      {
+        "mid": 0.20500000000000002,
+        "time": "2026-11-30T02:28:11.123505+00:00"
+      },
+      {
+        "mid": 0.225,
+        "time": "2026-11-30T12:00:37.065922+00:00"
+      },
+      {
+        "mid": 0.225,
+        "time": "2026-12-01T01:21:04.360080+00:00"
+      },
+      {
+        "mid": 0.225,
+        "time": "2026-12-01T17:30:33.523584+00:00"
+      },
+      {
+        "mid": 0.225,
+        "time": "2026-12-02T14:36:03.672185+00:00"
+      },
+      {
+        "mid": 0.315,
+        "time": "2027-01-01T02:15:09.707871+00:00"
+      }
+    ],
+    "tec-nfl-nfcnorth-2027-01-10-w-chi": [
+      {
+        "mid": 0.305,
+        "time": "2026-11-16T17:31:30.696695+00:00"
+      },
+      {
+        "mid": 0.305,
+        "time": "2026-11-17T00:59:53.208979+00:00"
+      },
+      {
+        "mid": 0.295,
+        "time": "2026-11-17T08:51:10.735082+00:00"
+      },
+      {
+        "mid": 0.295,
+        "time": "2026-11-17T17:56:15.004882+00:00"
+      },
+      {
+        "mid": 0.305,
+        "time": "2026-11-18T00:11:33.878840+00:00"
+      },
+      {
+        "mid": 0.315,
+        "time": "2026-11-18T07:19:19.503301+00:00"
+      },
+      {
+        "mid": 0.315,
+        "time": "2026-11-18T16:32:01.331043+00:00"
+      },
+      {
+        "mid": 0.315,
+        "time": "2026-11-18T23:02:29.803027+00:00"
+      },
+      {
+        "mid": 0.315,
+        "time": "2026-11-19T04:04:24.233509+00:00"
+      },
+      {
+        "mid": 0.345,
+        "time": "2026-11-19T21:00:57.592591+00:00"
+      },
+      {
+        "mid": 0.345,
+        "time": "2026-11-20T02:06:21.575078+00:00"
+      },
+      {
+        "mid": 0.325,
+        "time": "2026-11-20T09:56:51.087129+00:00"
+      },
+      {
+        "mid": 0.325,
+        "time": "2026-11-20T18:11:05.736311+00:00"
+      },
+      {
+        "mid": 0.305,
+        "time": "2026-11-20T23:58:45.579241+00:00"
+      },
+      {
+        "mid": 0.305,
+        "time": "2026-11-21T05:29:51.619692+00:00"
+      },
+      {
+        "mid": 0.305,
+        "time": "2026-11-21T13:39:19.158003+00:00"
+      },
+      {
+        "mid": 0.305,
+        "time": "2026-11-21T20:14:26.441997+00:00"
+      },
+      {
+        "mid": 0.305,
+        "time": "2026-11-22T00:20:38.674968+00:00"
+      },
+      {
+        "mid": 0.305,
+        "time": "2026-11-22T07:05:39.983448+00:00"
+      },
+      {
+        "mid": 0.315,
+        "time": "2026-11-22T15:13:48.578055+00:00"
+      },
+      {
+        "mid": 0.325,
+        "time": "2026-11-22T21:03:49.276173+00:00"
+      },
+      {
+        "mid": 0.335,
+        "time": "2026-11-23T01:32:35.413109+00:00"
+      },
+      {
+        "mid": 0.365,
+        "time": "2026-11-23T09:41:03.189725+00:00"
+      },
+      {
+        "mid": 0.365,
+        "time": "2026-11-23T21:40:23.277507+00:00"
+      },
+      {
+        "mid": 0.36,
+        "time": "2026-11-24T05:30:18.462197+00:00"
+      },
+      {
+        "mid": 0.355,
+        "time": "2026-11-24T16:10:30.712984+00:00"
+      },
+      {
+        "mid": 0.345,
+        "time": "2026-11-25T00:38:00.527050+00:00"
+      },
+      {
+        "mid": 0.345,
+        "time": "2026-11-25T09:04:46.493302+00:00"
+      },
+      {
+        "mid": 0.345,
+        "time": "2026-11-25T19:08:41.283926+00:00"
+      },
+      {
+        "mid": 0.335,
+        "time": "2026-11-26T02:09:20.588234+00:00"
+      },
+      {
+        "mid": 0.355,
+        "time": "2026-11-26T10:46:57.305479+00:00"
+      },
+      {
+        "mid": 0.275,
+        "time": "2026-11-26T19:51:11.313847+00:00"
+      },
+      {
+        "mid": 0.495,
+        "time": "2026-11-27T02:26:28.913322+00:00"
+      },
+      {
+        "mid": 0.495,
+        "time": "2026-11-27T11:05:30.141875+00:00"
+      },
+      {
+        "mid": 0.495,
+        "time": "2026-11-27T19:54:16.656559+00:00"
+      },
+      {
+        "mid": 0.415,
+        "time": "2026-11-28T02:16:26.908571+00:00"
+      },
+      {
+        "mid": 0.445,
+        "time": "2026-11-28T10:29:57.206847+00:00"
+      },
+      {
+        "mid": 0.455,
+        "time": "2026-11-28T18:22:05.410018+00:00"
+      },
+      {
+        "mid": 0.445,
+        "time": "2026-11-28T23:46:50.941672+00:00"
+      },
+      {
+        "mid": 0.445,
+        "time": "2026-11-29T03:57:31.416113+00:00"
+      },
+      {
+        "mid": 0.445,
+        "time": "2026-11-29T12:52:08.478676+00:00"
+      },
+      {
+        "mid": 0.455,
+        "time": "2026-11-29T20:59:33.311291+00:00"
+      },
+      {
+        "mid": 0.425,
+        "time": "2026-11-30T02:28:11.123505+00:00"
+      },
+      {
+        "mid": 0.425,
+        "time": "2026-11-30T12:00:37.065922+00:00"
+      },
+      {
+        "mid": 0.455,
+        "time": "2026-12-01T01:21:04.360080+00:00"
+      },
+      {
+        "mid": 0.435,
+        "time": "2026-12-01T17:30:33.523584+00:00"
+      },
+      {
+        "mid": 0.445,
+        "time": "2026-12-02T14:36:03.672185+00:00"
+      },
+      {
+        "mid": 0.685,
+        "time": "2027-01-01T02:15:09.707871+00:00"
+      }
+    ],
     "tec-nfl-nfcchamp-2027-01-31-w-sea": [
       {
         "mid": 0.10500000000000001,
@@ -5115,6 +5133,10 @@
       {
         "mid": 0.135,
         "time": "2026-12-31T21:52:57.461462+00:00"
+      },
+      {
+        "mid": 0.135,
+        "time": "2027-01-01T02:15:09.707871+00:00"
       }
     ],
     "tec-nfl-dpoy-2027-02-11-w-tjwatt": [
@@ -5205,6 +5227,10 @@
       {
         "mid": 0.07500000000000001,
         "time": "2026-12-31T21:52:57.461462+00:00"
+      },
+      {
+        "mid": 0.08499999999999999,
+        "time": "2027-01-01T02:15:09.707871+00:00"
       }
     ],
     "tec-nfl-afcchamp-2027-01-31-w-cinben": [
@@ -5379,13 +5405,13 @@
       {
         "mid": 0.10500000000000001,
         "time": "2026-12-31T21:52:57.461462+00:00"
+      },
+      {
+        "mid": 0.11,
+        "time": "2027-01-01T02:15:09.707871+00:00"
       }
     ],
     "tec-nfl-afcnorth-2027-01-10-w-cle": [
-      {
-        "mid": 0.155,
-        "time": "2026-12-20T13:13:09.652708+00:00"
-      },
       {
         "mid": 0.14,
         "time": "2026-12-20T17:44:22.122661+00:00"
@@ -5573,13 +5599,13 @@
       {
         "mid": 0.035,
         "time": "2026-12-31T21:52:57.461462+00:00"
+      },
+      {
+        "mid": 0.045,
+        "time": "2027-01-01T02:15:09.707871+00:00"
       }
     ],
     "tec-nfl-afcnorth-2027-01-10-w-cin": [
-      {
-        "mid": 0.745,
-        "time": "2026-12-20T13:13:09.652708+00:00"
-      },
       {
         "mid": 0.745,
         "time": "2026-12-20T17:44:22.122661+00:00"
@@ -5767,13 +5793,13 @@
       {
         "mid": 0.955,
         "time": "2026-12-31T21:52:57.461462+00:00"
+      },
+      {
+        "mid": 0.9299999999999999,
+        "time": "2027-01-01T02:15:09.707871+00:00"
       }
     ],
     "tec-nfl-mvp-2027-02-11-w-jaxsmi": [
-      {
-        "mid": 0.055,
-        "time": "2026-12-20T13:13:09.652708+00:00"
-      },
       {
         "mid": 0.055,
         "time": "2026-12-20T17:44:22.122661+00:00"
@@ -5961,13 +5987,13 @@
       {
         "mid": 0.125,
         "time": "2026-12-31T21:52:57.461462+00:00"
+      },
+      {
+        "mid": 0.14500000000000002,
+        "time": "2027-01-01T02:15:09.707871+00:00"
       }
     ],
     "tec-nfl-champ-2027-02-14-w-denbro": [
-      {
-        "mid": 0.055,
-        "time": "2026-12-20T13:13:09.652708+00:00"
-      },
       {
         "mid": 0.045,
         "time": "2026-12-20T17:44:22.122661+00:00"
@@ -6155,6 +6181,10 @@
       {
         "mid": 0.035,
         "time": "2026-12-31T21:52:57.461462+00:00"
+      },
+      {
+        "mid": 0.035,
+        "time": "2027-01-01T02:15:09.707871+00:00"
       }
     ],
     "tec-nfl-oroy-2027-02-11-w-fermen": [
@@ -6309,12 +6339,28 @@
       {
         "mid": 0.155,
         "time": "2026-12-31T21:52:57.461462+00:00"
+      },
+      {
+        "mid": 0.155,
+        "time": "2027-01-01T02:15:09.707871+00:00"
+      }
+    ],
+    "tec-nfl-afcwest-2027-01-10-w-den": [
+      {
+        "mid": 0.85,
+        "time": "2027-01-01T02:15:09.707871+00:00"
+      }
+    ],
+    "tec-nfl-afcnorth-2027-01-10-w-pit": [
+      {
+        "mid": 0.025,
+        "time": "2027-01-01T02:15:09.707871+00:00"
       }
     ]
   },
   "max_drawdown_pct": 0.0,
   "paper_status": "ACTIVE",
-  "paper_updated_at": "2026-12-31T21:52:57.461462+00:00",
+  "paper_updated_at": "2027-01-01T02:15:09.707871+00:00",
   "pricing_note": "Taker fee theta=0.0695 per official schedule (verified 2026-10-28); 0.5% adverse slippage per side is an assumption. No depth, latency, news attribution or settlement. Stale marks are not executable.",
   "fee_model": "POLYMARKET_US_TAKER_P_TIMES_ONE_MINUS_P",
   "fee_theta": 0.0695,
@@ -6822,13 +6868,13 @@
   "news_context": [
     {
       "slug": "tec-nfl-afcnorth-2027-01-10-w-cle",
-      "query": "division north afc",
+      "query": "afc division north",
       "articles": [
         {
           "headline": "AFC North Whiparound: Which division quarterbacks and coaches return in 2027? - The Athletic - The New York Times",
           "source": "The New York Times",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdjVFQnFuWUNkWUs1RlFTMDFiMzdnak1jVFZLeFpWb0ZBY3NrTElTOVoxUUxtOEJSRmoxZU1sMjhTdVpNLW16amFMcUdfRGJZeTdqeExod2t0YkxLUTJOZGRVdC14N0lERHV1NUN4VExVNHRiQ19pa0pMUmFmMFRJMVZTZkc1aHRa?oc=5",
-          "published_at": "2026-12-31T11:00:13+00:00",
+          "published_at": "2026-12-31T23:07:27+00:00",
           "matching_terms": [
             "afc",
             "division",
@@ -6848,10 +6894,10 @@
           "causation_verified": false
         },
         {
-          "headline": "NFL playoff picture: Bengals one win from clinching AFC North - USA Today",
-          "source": "USA Today",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPazdDd3EyT19SN3JFVGYxdS1Hd0xGWnRLXzVHUU96NmZSSFZiVk1VWjk4eUQ3MjFyN2N1SDVBaS1JMnhtZGZpSlRLWHBGQXN0R25Ob3czZWVGaDhJWll2VXJMNDhlT2NBN0NIYkVxbWtxaW5wVHVNTWVtS2dkSHhsSkkzMWM0S1F5aGZkZkVpWlVQeTliVXA1Z3VRTlFrSmNKYTVONTRpLVlheXltaUlNS2R1cElaSU9MZmRucDljUHNRSHJMZVpWeDBJT0F3SFVRTVVIUzVGMWItVWVjVy1pRjJxVnNYMnpnQnc?oc=5",
-          "published_at": "2026-12-31T21:05:53+00:00",
+          "headline": "AFC North Scenarios for Week 17: Bengals Can Clinch on New Year's Eve With a Win Over the Ravens - Pro Football Network",
+          "source": "Pro Football Network",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVU4xc1RDVER5eWxYLS1QTVRhYWFrSzdHb0JIS2lGamR2MTJCSHJybVBNMTI2T01Kc0FIdUo5Qm1MMl9VNXh5b2llX0J1c3AtZTBZX1JlT3VLRGdzWU8tXzFDWEl6Rmo3T21RanhyQXBjNDZGbDV6Rng1TU5kZ1Utb0Q2OWNnT3dVYi1Qb21IdUJxTjhfanM2ZTlRSGtOMWtzMlhaakZmak81dTMteXdLdDJicjl3WHh6MC1qTDNfa2FRZ3ZvTVdwUXFn?oc=5",
+          "published_at": "2026-12-31T23:00:54+00:00",
           "matching_terms": [
             "afc",
             "north"
@@ -6863,13 +6909,36 @@
     },
     {
       "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi",
-      "query": "football mvp pro",
-      "articles": [],
-      "status": "no_matching_recent_articles"
+      "query": "mvp pro football",
+      "articles": [
+        {
+          "headline": "JSN for MVP? | NFL Pro - NFL.com",
+          "source": "NFL.com",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFVWhGY2JwQWh6OEdlbkdkUk1OYjVNeGh5TS1XUTNuc0xQRWo5QldITC1MSWV6WkJUUFdodi1LRm1KQXM1STdFOGJOY0VOVFp2RW1UUzE4NTdwZw?oc=5",
+          "published_at": "2026-12-31T22:22:23+00:00",
+          "matching_terms": [
+            "mvp",
+            "pro"
+          ],
+          "causation_verified": false
+        },
+        {
+          "headline": "Seahawks Mailbag: Jaxon Smith-Njigba's Growing MVP Case, Seattle's Big Pro Bowl Snub & More - Seattle Seahawks",
+          "source": "Seattle Seahawks",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSE8xdHlsY3hBakthWVpPUnRkejdIc1llYXdqcjhObzV4bC1nR1BVOTB3X0NIaEVqZjQyWVVXM3FOZ3JzTlhXYWdfeGdQU01CYnR2NldYNVN3cC0wMEFjRG1DRFlNVUtBVjhEMjFXUXduOGlYblJ5cERsbWVfT0ZURkNSdm40UlR4bUs0RUF4WmY3NEFPLWtiX0lQbnp6X2c1R29oVE1wMWlKSmxIUjNoVlc1cGQxYVow?oc=5",
+          "published_at": "2027-01-01T00:33:46+00:00",
+          "matching_terms": [
+            "mvp",
+            "pro"
+          ],
+          "causation_verified": false
+        }
+      ],
+      "status": "matched"
     },
     {
       "slug": "tec-nfl-champ-2027-02-14-w-denbro",
-      "query": "champion football pro",
+      "query": "champion pro football",
       "articles": [
         {
           "headline": "Pro Football Hall of Fame finalists include Gronkowski, AP, Roethlisberger, Sherman - Antelope Valley Press",
@@ -6883,12 +6952,23 @@
           "causation_verified": false
         },
         {
-          "headline": "Leonard Fournette Agrees Cam Skattebo Crossed the Line in Sideline Clash With Giants HC John Harbaugh - Pro Football Network",
+          "headline": "Colin Cowherd Reacts to Panthers Stars Chuba Hubbard, Tetairoa McMillan’s Pro Bowl Snubs - Pro Football Network",
           "source": "Pro Football Network",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzJrZ2pzUS1kdk1sT3Eyb09CWnFKQW9HbmdzaDh4ZEhkaWxRbTYxakw0R29lUWNIVDBmT1owVGxjS2dPSENuSXhBTlNadXJYZVM4c0FEN05wOURJLTFrUDJxZ2NMTXozMWlkbDM5OHIzQVhiMkd2QVdhMXV4OWNzZU5CWFhkZ0NjUU1qQ25uQmJMem1FMU1FTTBfV3M?oc=5",
-          "published_at": "2026-12-31T19:32:49+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUnJqY3kwaWNIZUp2SjhELTRSb0FvTmxkMERLbnplZ0NCMHEybVhZaWZpVmFLcVNOWnowOVJacHdVU1BvVVhVTE0xN0JHWnFOTjNNcGRLQzZXZDJOMExCWDM4V1lIUXJ3Sm1uaE5XdVJ3RmJDRDh0UVIyWGJMUjZZVzloNFM4Nk9Zbnc?oc=5",
+          "published_at": "2026-12-31T22:17:11+00:00",
           "matching_terms": [
             "football",
+            "pro"
+          ],
+          "causation_verified": false
+        },
+        {
+          "headline": "Ex-Eagles Star & Super Bowl Champion Called NFL’s Biggest Pro Bowl Snub - Heavy.com",
+          "source": "Heavy.com",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZWM5S2R0LWQ5ZXZkMjFiZ3UxQmVtUG1zZDNOUUswUFpYSUQySlpCUGtzZ1p2Mk0wakNvQWt5YWFRQTZhRDBvODVaR3d5ckpzbXNBbVd1QnpSTm9KUG9lVGhIWHBzdnpyR2VXRlNFZG1PcWNOQnZCUV93WVM2NmR0NzZYR2g4U1hjNFlj?oc=5",
+          "published_at": "2026-12-31T13:33:00+00:00",
+          "matching_terms": [
+            "champion",
             "pro"
           ],
           "causation_verified": false
@@ -6897,52 +6977,40 @@
       "status": "matched"
     }
   ],
-  "news_updated_at": "2026-12-31T21:52:57.595557+00:00",
+  "news_updated_at": "2027-01-01T02:15:09.942823+00:00",
   "news_note": "Public RSS headlines, time-window and keyword matches only; NOT proof of causation and NOT a trading signal.",
   "watchlist": {
     "tec-nfl-afcnorth-2027-01-10-w-cle": {
       "title": "AFC North Division Winner",
-      "last_valid": "2026-12-31T21:52:25.308116+00:00"
+      "last_valid": "2027-01-01T02:14:37.784464+00:00"
     },
     "tec-nfl-afcnorth-2027-01-10-w-cin": {
       "title": "AFC North Division Winner",
-      "last_valid": "2026-12-31T21:52:25.308116+00:00"
+      "last_valid": "2027-01-01T02:14:37.784464+00:00"
     },
     "tec-nfl-mvp-2027-02-11-w-jaxsmi": {
       "title": "Pro Football MVP",
-      "last_valid": "2026-12-31T21:52:25.308116+00:00"
+      "last_valid": "2027-01-01T02:14:37.784464+00:00"
     },
     "tec-nfl-champ-2027-02-14-w-denbro": {
       "title": "Pro Football Champion 2027",
-      "last_valid": "2026-12-31T21:52:25.308116+00:00"
+      "last_valid": "2027-01-01T02:14:37.784464+00:00"
     },
     "tec-nfl-afcchamp-2027-01-31-w-cinben": {
       "title": "AFC Champion",
-      "last_valid": "2026-12-31T21:52:25.308116+00:00"
+      "last_valid": "2027-01-01T02:14:37.784464+00:00"
     },
     "tec-nfl-oroy-2027-02-11-w-fermen": {
       "title": "Pro Football Offensive Rookie of the Year",
-      "last_valid": "2026-12-31T21:52:25.308116+00:00"
+      "last_valid": "2027-01-01T02:14:37.784464+00:00"
     },
     "tec-nfl-dpoy-2027-02-11-w-tjwatt": {
       "title": "Pro Football Defensive Player of the Year",
-      "last_valid": "2026-12-31T21:52:25.308116+00:00"
+      "last_valid": "2027-01-01T02:14:37.784464+00:00"
     },
     "tec-nfl-nfcchamp-2027-01-31-w-sea": {
       "title": "NFC Champion",
-      "last_valid": "2026-12-31T21:52:25.308116+00:00"
-    },
-    "tec-nfl-nfcchamp-2027-01-31-w-was": {
-      "title": "NFC Champion",
-      "last_valid": "2026-12-31T01:22:52.880748+00:00"
-    },
-    "tec-nfl-nfcchamp-2027-01-31-w-nyg": {
-      "title": "NFC Champion",
-      "last_valid": "2026-12-31T01:22:52.880748+00:00"
-    },
-    "tec-nfl-nfcchamp-2027-01-31-w-min": {
-      "title": "NFC Champion",
-      "last_valid": "2026-12-31T01:22:52.880748+00:00"
+      "last_valid": "2027-01-01T02:14:37.784464+00:00"
     },
     "tec-nfl-nfcchamp-2027-01-31-w-car": {
       "title": "NFC Champion",
@@ -6955,6 +7023,22 @@
     "tec-nfl-dpoy-2027-02-11-w-wiland": {
       "title": "Pro Football Defensive Player of the Year",
       "last_valid": "2026-12-31T21:52:25.308116+00:00"
+    },
+    "tec-nfl-afcwest-2027-01-10-w-den": {
+      "title": "AFC West Division Winner",
+      "last_valid": "2027-01-01T02:14:37.784464+00:00"
+    },
+    "tec-nfl-afcnorth-2027-01-10-w-pit": {
+      "title": "AFC North Division Winner",
+      "last_valid": "2027-01-01T02:14:37.784464+00:00"
+    },
+    "tec-nfl-nfcnorth-2027-01-10-w-chi": {
+      "title": "NFC North Division Winner",
+      "last_valid": "2027-01-01T02:14:37.784464+00:00"
+    },
+    "tec-nfl-nfcnorth-2027-01-10-w-det": {
+      "title": "NFC North Division Winner",
+      "last_valid": "2027-01-01T02:14:37.784464+00:00"
     }
   },
   "momentum_lookback_minutes": [
@@ -6965,7 +7049,7 @@
   "fee_verified_at": "2026-10-28",
   "account_link": {
     "status": "connected_read_only",
-    "checked_at": "2026-12-31T21:52:58.920523+00:00",
+    "checked_at": "2027-01-01T02:15:11.267175+00:00",
     "live_trading_enabled": false
   }
 }
