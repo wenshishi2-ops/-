@@ -4,13 +4,13 @@
   "strategy": "COST_ADJUSTED_MOMENTUM",
   "cash": 3000.0,
   "equity": 3000.0,
-  "last_scan": "2027-01-02T02:58:08.476742+00:00",
+  "last_scan": "2027-01-02T09:52:18.435011+00:00",
   "markets": [
     {
       "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi",
       "title": "Pro Football MVP",
       "bid": 0.13,
-      "ask": 0.14
+      "ask": 0.15
     },
     {
       "slug": "tec-nfl-champ-2027-02-14-w-denbro",
@@ -27,8 +27,8 @@
     {
       "slug": "tec-nfl-oroy-2027-02-11-w-fermen",
       "title": "Pro Football Offensive Rookie of the Year",
-      "bid": 0.2,
-      "ask": 0.21
+      "bid": 0.19,
+      "ask": 0.2
     },
     {
       "slug": "tec-nfl-dpoy-2027-02-11-w-tjwatt",
@@ -39,8 +39,8 @@
     {
       "slug": "tec-nfl-nfcchamp-2027-01-31-w-sea",
       "title": "NFC Champion",
-      "bid": 0.13,
-      "ask": 0.14
+      "bid": 0.14,
+      "ask": 0.15
     },
     {
       "slug": "tec-nfl-champ-2027-02-14-w-carpan",
@@ -55,10 +55,16 @@
       "ask": 0.05
     },
     {
-      "slug": "tec-nfl-champ-2027-02-14-w-cinben",
-      "title": "Pro Football Champion 2027",
-      "bid": 0.05,
-      "ask": 0.06
+      "slug": "tec-nfl-droy-2027-02-11-w-dilthi",
+      "title": "Pro Football Defensive Rookie of the Year",
+      "bid": 0.01,
+      "ask": 0.02
+    },
+    {
+      "slug": "tec-nfl-droy-2027-02-11-w-davbai",
+      "title": "Pro Football Defensive Rookie of the Year",
+      "bid": 0.9,
+      "ask": 0.91
     }
   ],
   "trades": [],
@@ -68,21 +74,21 @@
     "eligible_markets": 30,
     "market_samples": [
       {
-        "slug": "tec-nfl-champ-2027-02-14-w-carpan",
+        "slug": "tec-nfl-droy-2027-02-11-w-emmmcn",
         "closed": false,
-        "endDate": "2027-03-01T04:00:00Z",
+        "endDate": "2027-02-26T04:00:00Z",
         "rejected": null
       },
       {
-        "slug": "tec-nfl-champ-2027-02-14-w-clebro",
+        "slug": "tec-nfl-droy-2027-02-11-w-dilthi",
         "closed": false,
-        "endDate": "2027-03-01T04:00:00Z",
+        "endDate": "2027-02-26T04:00:00Z",
         "rejected": null
       },
       {
-        "slug": "tec-nfl-afcchamp-2027-01-31-w-newpat",
+        "slug": "tec-nfl-droy-2027-02-11-w-davbai",
         "closed": false,
-        "endDate": "2027-02-15T04:00:00Z",
+        "endDate": "2027-02-26T04:00:00Z",
         "rejected": null
       }
     ],
@@ -93,15 +99,16 @@
       "past_end": 0,
       "higher_fee_category": 0
     },
-    "watched_markets": 9,
-    "slugs_checked": 10,
-    "valid_quotes": 9,
+    "watched_markets": 11,
+    "slugs_checked": 12,
+    "valid_quotes": 10,
     "sample_errors": [
-      "tec-nfl-champ-2027-02-14-w-clebro: no valid two-sided BBO"
+      "tec-nfl-droy-2027-02-11-w-emmmcn: no valid two-sided BBO",
+      "tec-nfl-droy-2027-02-11-w-danpon: no valid two-sided BBO"
     ],
     "rate_limited": false
   },
-  "quotes_as_of": "2027-01-02T02:58:08.476742+00:00",
+  "quotes_as_of": "2027-01-02T09:52:18.435011+00:00",
   "peak_equity": 3000.0,
   "initial_capital": 3000.0,
   "virtual_deposits": 2000.0,
@@ -5427,16 +5434,6 @@
         "time": "2027-01-01T02:15:09.707871+00:00"
       }
     ],
-    "tec-nfl-afcchamp-2027-01-31-w-newpat": [
-      {
-        "mid": 0.08,
-        "time": "2026-11-08T14:35:53.970680+00:00"
-      },
-      {
-        "mid": 0.045,
-        "time": "2027-01-02T02:58:34.785832+00:00"
-      }
-    ],
     "tec-nfl-champ-2027-02-14-w-cinben": [
       {
         "mid": 0.045,
@@ -5447,6 +5444,20 @@
         "time": "2027-01-02T02:58:34.785832+00:00"
       }
     ],
+    "tec-nfl-afcchamp-2027-01-31-w-newpat": [
+      {
+        "mid": 0.08,
+        "time": "2026-11-08T14:35:53.970680+00:00"
+      },
+      {
+        "mid": 0.045,
+        "time": "2027-01-02T02:58:34.785832+00:00"
+      },
+      {
+        "mid": 0.045,
+        "time": "2027-01-02T09:52:50.162585+00:00"
+      }
+    ],
     "tec-nfl-champ-2027-02-14-w-carpan": [
       {
         "mid": 0.015,
@@ -5455,6 +5466,10 @@
       {
         "mid": 0.015,
         "time": "2027-01-02T02:58:34.785832+00:00"
+      },
+      {
+        "mid": 0.015,
+        "time": "2027-01-02T09:52:50.162585+00:00"
       }
     ],
     "tec-nfl-nfcchamp-2027-01-31-w-sea": [
@@ -5549,6 +5564,10 @@
       {
         "mid": 0.135,
         "time": "2027-01-02T02:58:34.785832+00:00"
+      },
+      {
+        "mid": 0.14500000000000002,
+        "time": "2027-01-02T09:52:50.162585+00:00"
       }
     ],
     "tec-nfl-dpoy-2027-02-11-w-tjwatt": [
@@ -5659,13 +5678,13 @@
       {
         "mid": 0.08,
         "time": "2027-01-02T02:58:34.785832+00:00"
+      },
+      {
+        "mid": 0.08,
+        "time": "2027-01-02T09:52:50.162585+00:00"
       }
     ],
     "tec-nfl-afcchamp-2027-01-31-w-cinben": [
-      {
-        "mid": 0.155,
-        "time": "2026-11-29T12:52:08.478676+00:00"
-      },
       {
         "mid": 0.095,
         "time": "2026-12-21T19:27:38.429406+00:00"
@@ -5853,13 +5872,13 @@
       {
         "mid": 0.11499999999999999,
         "time": "2027-01-02T02:58:34.785832+00:00"
+      },
+      {
+        "mid": 0.11499999999999999,
+        "time": "2027-01-02T09:52:50.162585+00:00"
       }
     ],
     "tec-nfl-mvp-2027-02-11-w-jaxsmi": [
-      {
-        "mid": 0.035,
-        "time": "2026-12-21T09:42:56.040763+00:00"
-      },
       {
         "mid": 0.035,
         "time": "2026-12-21T19:27:38.429406+00:00"
@@ -6047,13 +6066,13 @@
       {
         "mid": 0.135,
         "time": "2027-01-02T02:58:34.785832+00:00"
+      },
+      {
+        "mid": 0.14,
+        "time": "2027-01-02T09:52:50.162585+00:00"
       }
     ],
     "tec-nfl-champ-2027-02-14-w-denbro": [
-      {
-        "mid": 0.055,
-        "time": "2026-12-21T09:42:56.040763+00:00"
-      },
       {
         "mid": 0.055,
         "time": "2026-12-21T19:27:38.429406+00:00"
@@ -6241,6 +6260,10 @@
       {
         "mid": 0.035,
         "time": "2027-01-02T02:58:34.785832+00:00"
+      },
+      {
+        "mid": 0.035,
+        "time": "2027-01-02T09:52:50.162585+00:00"
       }
     ],
     "tec-nfl-oroy-2027-02-11-w-fermen": [
@@ -6415,12 +6438,28 @@
       {
         "mid": 0.20500000000000002,
         "time": "2027-01-02T02:58:34.785832+00:00"
+      },
+      {
+        "mid": 0.195,
+        "time": "2027-01-02T09:52:50.162585+00:00"
+      }
+    ],
+    "tec-nfl-droy-2027-02-11-w-dilthi": [
+      {
+        "mid": 0.015,
+        "time": "2027-01-02T09:52:50.162585+00:00"
+      }
+    ],
+    "tec-nfl-droy-2027-02-11-w-davbai": [
+      {
+        "mid": 0.905,
+        "time": "2027-01-02T09:52:50.162585+00:00"
       }
     ]
   },
   "max_drawdown_pct": 0.0,
   "paper_status": "ACTIVE",
-  "paper_updated_at": "2027-01-02T02:58:34.785832+00:00",
+  "paper_updated_at": "2027-01-02T09:52:50.162585+00:00",
   "pricing_note": "Taker fee theta=0.0695 per official schedule (verified 2026-10-28); 0.5% adverse slippage per side is an assumption. No depth, latency, news attribution or settlement. Stale marks are not executable.",
   "fee_model": "POLYMARKET_US_TAKER_P_TIMES_ONE_MINUS_P",
   "fee_theta": 0.0695,
@@ -6928,24 +6967,13 @@
   "news_context": [
     {
       "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi",
-      "query": "football mvp pro",
+      "query": "pro football mvp",
       "articles": [
         {
-          "headline": "Joe Burrow endorses Ken Anderson for Pro Football Hall of Fame - Rock Hill Herald",
-          "source": "Rock Hill Herald",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VbWFJc0REYkR2ejFKLWJLWEFQWnIyRVFBaDh5NGhsc3Y3bkNjaExabS1zZEZUZFV4UWVsR1ZDakhEVTlFc2F6M3hwZ1FkSXF0Y2hQVHc1M2NCWk93OFFNNXhXa0c3Y2JY?oc=5",
-          "published_at": "2027-01-01T08:58:00+00:00",
-          "matching_terms": [
-            "football",
-            "pro"
-          ],
-          "causation_verified": false
-        },
-        {
-          "headline": "Bengals Defense Will Get Them Knocked Out of Playoffs Early Despite Joe Burrow's Big Night, Donte Whitner Believes - Pro Football Network",
+          "headline": "Lamar Jackson's Future With Ravens Questioned as Rondé Barber Says 'His Body Is Breaking Down' - Pro Football Network",
           "source": "Pro Football Network",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTFdzWFFZOExnVnNuUVJiaWdCWklIR3JteXRnR0xUb3FOdU01VkxZdUJyUUl6QV9jeUpna1IwSXYzeDBnVlVWRHV6cGE3azVlZ3VId3B2UEtjRGdodllodjB1bkgzbFBJc3ptTWRwUDVGNDJCNVYwbHN3aFJCZGtFUjNTU3hER1BfTEREVTl4VjgtN2hkdWFsbA?oc=5",
-          "published_at": "2027-01-01T17:37:39+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd3Y3LUxjdVczR29lelJ3UFNKQ3dPNHdhQ0ZyYnk0dmdjUUY4RlpJZ2RUWU5UVnRRdE5jWEgyVVV5VnV2Yk5GNkdjMWh0MTFTUkpKcGltbk1iTWtCWDFJUHJHSmhpa2pMbkNjRDYwS01sQnlFbWhrQXU0NTdPMmVpVWQ4dmNIRFJUakN5akthMFMyR3dVVVllRC1TZGd5V29vNlE?oc=5",
+          "published_at": "2027-01-02T07:13:49+00:00",
           "matching_terms": [
             "football",
             "pro"
@@ -6957,13 +6985,36 @@
     },
     {
       "slug": "tec-nfl-champ-2027-02-14-w-denbro",
-      "query": "football champion pro",
+      "query": "pro football champion",
       "articles": [
         {
-          "headline": "NFL Fans React As Rams Rule Out Myles Garrett for Week 17 Due to Injury - Pro Football Network",
+          "headline": "Seahawks Are 'Most Disrespected Super Bowl Champion,' ESPN's Kevin Clark Believes Ahead of Playoffs - Pro Football Network",
           "source": "Pro Football Network",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13Yk84aDZrcXoxZWs0ZWpxdnNBd0tVNHJLYXJTRFBiQWRVcXc2eHpzZkRGcEQ4SVlQZ2t1RkdZSmMtcDFHY2dZd25QMENERUVtc2RTSlpKV0xUbV91a1NuWGItQnQ3aldNMFZCWnBka3ZDNDh2bktCQlEtOA?oc=5",
-          "published_at": "2027-01-01T22:33:31+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWNoY0FSekJ4M2pNQ3lYb2lfbFptcUpKZEh5YU1BNTZQd2FodTViSkIxUGRuc1BwenZIVlNjOUdNMzB4REVSRUphSjNIaWZJSFQzRGE3a21yVjl1ZkhJSzEwTUE1WVdiOV8zMWdBSTFRZzh2elVJR2FUNV9hOHJfeHA3SXFpV3ZyRTY0?oc=5",
+          "published_at": "2027-01-01T19:19:48+00:00",
+          "matching_terms": [
+            "champion",
+            "football",
+            "pro"
+          ],
+          "causation_verified": false
+        },
+        {
+          "headline": "Lions Defense Turns Around After Rough Start as Damien Woody Says Kelvin Sheppard Deserves Credit - Pro Football Network",
+          "source": "Pro Football Network",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNjYxNEZqVjhpelBrWnJqMTNYZTAtT0JSeV96MUcxbkR2OUFRMUZJcDdLNDNybXZqQ2dHRHZScDBxU3lFODNhaDdjUkprMG1nUU5NQ3NMbXlqNDJlUUJtcVdRaXdVbUVGN19PYU8ta09pb3FkS1VGdnpnX2hUYXZLSnlJZXA3dWwxZ0JOdEZuY0hoZTVnUmNxQmZ0eHNGdw?oc=5",
+          "published_at": "2027-01-02T01:01:31+00:00",
+          "matching_terms": [
+            "football",
+            "pro"
+          ],
+          "causation_verified": false
+        },
+        {
+          "headline": "Shedeur Sanders Faces Doubts Over Browns Starting Job After Two Rough Games, Asante Samuel Says - Pro Football Network",
+          "source": "Pro Football Network",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDZzc2FmQ1JfUGtBSXpEUEJyU29IeDJSX2NmaGZUVE1NWTJ5SEwwM0tkYy0xS3BxV3duanVQaFQ3WDJQNkVxVU9McHo1VGhxNkc2YlM3NnZpN05CNmNKZVhHNEZ0T2x5c2pGMU1vQmdoN2pEcW9CeU9GT2F3cklCam1YeVc4TGRZc3c?oc=5",
+          "published_at": "2027-01-02T06:40:13+00:00",
           "matching_terms": [
             "football",
             "pro"
@@ -6976,66 +7027,74 @@
     {
       "slug": "tec-nfl-afcchamp-2027-01-31-w-cinben",
       "query": "champion afc",
-      "articles": [],
-      "status": "no_matching_recent_articles"
-    },
-    {
-      "slug": "tec-nfl-oroy-2027-02-11-w-fermen",
-      "query": "football offensive pro rookie",
       "articles": [
         {
-          "headline": "Good news, bad news: Lions’ offensive line set to get a boost, but defense will be down starting safeties against the Bears - Detroit Football Network",
-          "source": "Detroit Football Network",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CdnJGU3JxSk8wMlAzWFl4SUp1RVNNWjc1RnRjYUtsWlRlOWFzMFowV0FhOHByQTVSLU9pME0zUVk5UUxBeXNxcTRSMEFCT1M3X1AyblcyZC02X0VxMk9RQ01tWl9sRThoZXQxNDJiR2JqSVV3VFNR?oc=5",
-          "published_at": "2027-01-01T21:33:10+00:00",
+          "headline": "‘Doesn’t Matter How They Won’ — Chiefs Super Bowl Champion Defends Joe Burrow, Bengals Amid Criticism Over AFC North Title Celebrations - NewsBreak: Local News & Alerts",
+          "source": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNa0k0N0E1clV5WHEtWGVTdVlXMUJmd0d1bU5EZU5WZHVyUks4bk9BWDZ6aThvSVFQZ0dRODY2MHBEdkpqV0dpekhjbnNNcGR6cTRxWnNFSVpOUlVvRllOZEZqcnZTQmYxUmpRTjJnc0pIOVZoX2NjTE1WU210QnBFQmtXTHoyY1ZQUjNKd0ljSTd6YU40Nk1xMXB1bldmZUxKdWNVS0lVa3NQVnZNcEdrZVMtVG9PMjFKLVVWNnZJT0xUWW9zUVNqTkFDZEV4V1NTRjBiQ2VtWFBEUDFFN3Z2eHdqdXpfMUF2R0RXaWZKWjkzWjVwYzBUTWxTZXBrVEtfM3BKNzZNUThHeFI4X2lNaVRLUlY5N19kNndPMnVXcm1qXzVMUEFBdC11X09wSVFEMEE?oc=5",
+          "published_at": "2027-01-01T19:26:34+00:00",
           "matching_terms": [
-            "football",
-            "offensive"
+            "afc",
+            "champion"
           ],
           "causation_verified": false
         }
       ],
       "status": "matched"
+    },
+    {
+      "slug": "tec-nfl-oroy-2027-02-11-w-fermen",
+      "query": "pro football rookie offensive",
+      "articles": [],
+      "status": "no_matching_recent_articles"
     }
   ],
-  "news_updated_at": "2027-01-02T02:58:34.899097+00:00",
+  "news_updated_at": "2027-01-02T09:52:50.312510+00:00",
   "news_note": "Public RSS headlines, time-window and keyword matches only; NOT proof of causation and NOT a trading signal.",
   "watchlist": {
     "tec-nfl-mvp-2027-02-11-w-jaxsmi": {
       "title": "Pro Football MVP",
-      "last_valid": "2027-01-02T02:58:08.476742+00:00"
+      "last_valid": "2027-01-02T09:52:18.435011+00:00"
     },
     "tec-nfl-champ-2027-02-14-w-denbro": {
       "title": "Pro Football Champion 2027",
-      "last_valid": "2027-01-02T02:58:08.476742+00:00"
+      "last_valid": "2027-01-02T09:52:18.435011+00:00"
     },
     "tec-nfl-afcchamp-2027-01-31-w-cinben": {
       "title": "AFC Champion",
-      "last_valid": "2027-01-02T02:58:08.476742+00:00"
+      "last_valid": "2027-01-02T09:52:18.435011+00:00"
     },
     "tec-nfl-oroy-2027-02-11-w-fermen": {
       "title": "Pro Football Offensive Rookie of the Year",
-      "last_valid": "2027-01-02T02:58:08.476742+00:00"
+      "last_valid": "2027-01-02T09:52:18.435011+00:00"
     },
     "tec-nfl-dpoy-2027-02-11-w-tjwatt": {
       "title": "Pro Football Defensive Player of the Year",
-      "last_valid": "2027-01-02T02:58:08.476742+00:00"
+      "last_valid": "2027-01-02T09:52:18.435011+00:00"
     },
     "tec-nfl-nfcchamp-2027-01-31-w-sea": {
       "title": "NFC Champion",
-      "last_valid": "2027-01-02T02:58:08.476742+00:00"
+      "last_valid": "2027-01-02T09:52:18.435011+00:00"
     },
     "tec-nfl-champ-2027-02-14-w-carpan": {
       "title": "Pro Football Champion 2027",
-      "last_valid": "2027-01-02T02:58:08.476742+00:00"
+      "last_valid": "2027-01-02T09:52:18.435011+00:00"
     },
     "tec-nfl-afcchamp-2027-01-31-w-newpat": {
       "title": "AFC Champion",
-      "last_valid": "2027-01-02T02:58:08.476742+00:00"
+      "last_valid": "2027-01-02T09:52:18.435011+00:00"
     },
     "tec-nfl-champ-2027-02-14-w-cinben": {
       "title": "Pro Football Champion 2027",
       "last_valid": "2027-01-02T02:58:08.476742+00:00"
+    },
+    "tec-nfl-droy-2027-02-11-w-dilthi": {
+      "title": "Pro Football Defensive Rookie of the Year",
+      "last_valid": "2027-01-02T09:52:18.435011+00:00"
+    },
+    "tec-nfl-droy-2027-02-11-w-davbai": {
+      "title": "Pro Football Defensive Rookie of the Year",
+      "last_valid": "2027-01-02T09:52:18.435011+00:00"
     }
   },
   "momentum_lookback_minutes": [
@@ -7046,7 +7105,7 @@
   "fee_verified_at": "2026-10-28",
   "account_link": {
     "status": "connected_read_only",
-    "checked_at": "2027-01-02T02:58:36.620825+00:00",
+    "checked_at": "2027-01-02T09:52:51.647350+00:00",
     "live_trading_enabled": false
   }
 }
